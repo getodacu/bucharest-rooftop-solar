@@ -6,26 +6,28 @@ This project estimates typical incident shortwave energy per square metre of roo
 
 The second release compares building shadows and tree canopy across all **174,295 buildings in six sectors**, using twelve reserved neighbourhood windows and a finer numerical run on all 206 tiles. **86,489 buildings qualify for a shaded annual estimate**, covering 31.24 km² or 72.3% of mapped roof area. That adds 4,648 buildings and 0.857 km² net. The accompanying monthly series uses one consistent model per roof. [Iteration 2 results, recommendations and reproduction commands](docs/iteration2-results.md) · [Original research plan](docs/citywide-iteration-2.md)
 
+Download the [study output archive](https://github.com/getodacu/bucharest-rooftop-solar/releases/download/iteration-2/bucharest-solar-outputs.zip) for both versions of the GeoParquet data, the inventory and audit layers, the offline atlas, and supporting tables. The archive preserves the `outputs/` paths used in the runbook and includes the [source attribution](outputs/ATTRIBUTION.md).
+
 | Iteration 2 product | Use |
 |---|---|
-| [Open the interactive Bucharest Solar Atlas](outputs/iteration2/bucharest-solar-atlas.html) | Switch between irradiation, shaded-estimate coverage and consistently sunny roofs for any season or the full year. Select a 400 m cell to inspect individual buildings. The HTML file works offline in a current browser. |
-| [Building estimates and scenario ranges](outputs/iteration2/solar_buildings.parquet) | Use `screened_shaded_annual_kwh_m2` for annual screening, `estimate_model` for the coherent monthly series, and `stable_sunniest_fifth_annual` for a scenario-tested sector shortlist. |
+| [Download the interactive Bucharest Solar Atlas](https://github.com/getodacu/bucharest-rooftop-solar/releases/download/iteration-2/bucharest-solar-atlas.html) | Switch between irradiation, shaded-estimate coverage and consistently sunny roofs for any season or the full year. Select a 400 m cell to inspect individual buildings. The HTML file works offline in a current browser. |
+| [Building estimates and scenario ranges](https://github.com/getodacu/bucharest-rooftop-solar/releases/download/iteration-2/solar_buildings.parquet) | Use `screened_shaded_annual_kwh_m2` for annual screening, `estimate_model` for the coherent monthly series, and `stable_sunniest_fifth_annual` for a scenario-tested sector shortlist. |
 | [Sector transitions](outputs/experiments/iteration2_release_sector_period.csv) · [Annual map](outputs/figures/iteration2_sector_annual_support.png) | Compare newly supported, lost and unresolved roofs by count and projected area. |
-| [Copernicus height matches](outputs/iteration2/height_bbh_city_matches.parquet) · [Source notes](docs/iteration2-sources.md) | Join by `building_id` for cell counts, median heights and within-roof variation. |
+| [Copernicus height matches](https://github.com/getodacu/bucharest-rooftop-solar/releases/download/iteration-2/height_bbh_city_matches.parquet) · [Source notes](docs/iteration2-sources.md) | Join by `building_id` for cell counts, median heights and within-roof variation. |
 | [Release checks](outputs/experiments/iteration2_release_checks.json) · [Canopy rank comparisons](outputs/experiments/iteration2_release_rank_opportunity.csv) | Check inputs, sector denominators, period sums and rank eligibility. |
 
-## First release and local downloads
+## First release downloads
 
 Every one of the **174,295 mapped buildings** has annual, seasonal and monthly values. The citywide unshaded horizontal reference is **1,431.0 kWh/m² per year**. Building shadows were calculated on all **206 tiles**, including exterior obstructions. The release selects shaded blocks for **81,840 buildings** and a whole-roof facet estimate for **one building**. Together they cover **70.3% of projected area**. The other **92,454 buildings** carry the common unshaded baseline, an explicit fallback reason and diagnostic shadow estimates. Treating those fallback values as evidence of sunny roofs would distort a ranking.
 
 Winter shading had the greatest relative effect in Lipscani. The median winter loss was **11.3%**, compared with **3.1%** in Drumul Taberei and **8.8%** in Primăverii. Assumed heights, canopy and roof geometry could each alter rankings materially. On the separate Tei holdout, a finer angular and distance calculation changed the annual estimate by less than 4.15 kWh/m² for 90% of the roofs. [Full research report](docs/research-report.md) · [Pilot and holdout evidence](outputs/experiments/)
 
-| Local product | Contents |
+| First release product | Contents |
 |---|---|
-| [Citywide building estimates](outputs/solar_buildings.parquet) | One GeoParquet row per mapped building, including geometry, sector, selected model, height provenance, irradiation per m², incident kWh, competing estimates and quality flags. |
-| [Horizontal baseline](outputs/solar_baseline.parquet) | All 174,295 footprints with their common horizontal annual, seasonal and monthly reference. |
-| [Mapped roof facets](outputs/solar_facets.parquet) | 103 faces on 20 buildings, including 99 faces on partial roofs. Each face has matched flat and unshaded comparators. |
-| [Canopy proximity](outputs/solar_canopy_proximity.parquet) | One row per building with 2019 canopy proximity and coverage flags. Join by `building_id`. |
+| [Citywide building estimates](https://github.com/getodacu/bucharest-rooftop-solar/releases/download/iteration-2/solar_buildings_v1.parquet) | One GeoParquet row per mapped building, including geometry, sector, selected model, height provenance, irradiation per m², incident kWh, competing estimates and quality flags. |
+| [Horizontal baseline](https://github.com/getodacu/bucharest-rooftop-solar/releases/download/iteration-2/solar_baseline.parquet) | All 174,295 footprints with their common horizontal annual, seasonal and monthly reference. |
+| [Mapped roof facets](https://github.com/getodacu/bucharest-rooftop-solar/releases/download/iteration-2/solar_facets.parquet) | 103 faces on 20 buildings, including 99 faces on partial roofs. Each face has matched flat and unshaded comparators. |
+| [Canopy proximity](https://github.com/getodacu/bucharest-rooftop-solar/releases/download/iteration-2/solar_canopy_proximity.parquet) | One row per building with 2019 canopy proximity and coverage flags. Join by `building_id`. |
 | [Six-sector audit](outputs/inventory/coverage_by_sector.csv) | Counts, areas, source agreement, usable heights, roof attributes and boundary-crossing records. [Sector and class breakdown](outputs/inventory/coverage_by_sector_class.csv) |
 | [Source manifest](data-manifest/README.md) | Pinned public inputs, release-specific reuse terms, attribution, access routes and checksums. [Source notes](docs/sources.md) · Include the [redistribution notice](data-manifest/ATTRIBUTION.md) when sharing data. |
 | [Independent checks](outputs/verification/final_export_checks.json) | Export hashes and counts, geometry and ID reconciliation, area and energy checks. [Fresh-environment pilot reproduction](outputs/verification/isolated_pilot_reproduction.json) |
@@ -55,7 +57,7 @@ curl --fail --remove-on-error --silent --show-error --location \
 .venv/bin/python scripts/weather.py
 ```
 
-The weather download specification contains the exact requests. Before adopting a redownloaded series, compare its checksum with the [weather manifest](data-manifest/weather.json). The parser checks the returned product, units, horizon setting and all 166,536 expected hours. The repository includes summary tables, maps and verification receipts. Raw downloads, intermediate spatial caches and large building-level exports live locally and can be rebuilt with the pinned inputs and stage commands. [Weather analysis](docs/weather.md)
+The weather download specification contains the exact requests. Before adopting a redownloaded series, compare its checksum with the [weather manifest](data-manifest/weather.json). The parser checks the returned product, units, horizon setting and all 166,536 expected hours. The repository includes summary tables, maps and verification receipts. Raw downloads and intermediate spatial caches are generated locally. The building-level exports are available in the study output archive and can be rebuilt with the pinned inputs and stage commands. [Weather analysis](docs/weather.md)
 
 The [ancillary source notes](docs/sources.md) document tile selection, recovered acquisition history, imagery dates, validity masks and comparison evidence. Keep the [redistribution notice](data-manifest/ATTRIBUTION.md) with shared local data products.
 

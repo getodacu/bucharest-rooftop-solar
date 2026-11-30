@@ -26,7 +26,7 @@ Use the November 2026 building IDs, the existing 1 km inventory of exterior obst
 
 ### 2. Improve heights for roofs and for buildings that shade them
 
-Use Sector 5 tile `486_268` for development. It contains 3,031 reference-only roofs. Pair it with tile `489_273`, whose Sector 1 portion contains 1,120 such roofs. Both are deliberately difficult cases. The 12 reserved windows supply the transfer test. [Building and tile IDs](../outputs/solar_buildings.parquet)
+Use Sector 5 tile `486_268` for development. It contains 3,031 reference-only roofs. Pair it with tile `489_273`, whose Sector 1 portion contains 1,120 such roofs. Both are deliberately difficult cases. The 12 reserved windows supply the transfer test. [Building and tile IDs](https://github.com/getodacu/bucharest-rooftop-solar/releases/download/iteration-2/solar_buildings_v1.parquet)
 
 For each target roof, update its own height and linked parts, then test an update to surrounding buildings alone, then apply both together. Start with large buildings that cast shadows onto several uncertain roofs. For the Copernicus raster, compare whole-cell and 80%-overlap matches, check invalid values, acquisition vintage and within-roof variation, and retain existing mapped or floor-derived heights as comparators. The catalogue and grid metadata were readable anonymously. The advertised product download returned HTTP 401 without a token. A public self-service download and inspection of the pixels is the next acquisition step. [Grid and access record](../data-manifest/urban_atlas_height_grid.json) · [Product manual and reuse terms](https://land.copernicus.eu/en/technical-library/product-user-manual-building-block-height-2021/@@download/file)
 
