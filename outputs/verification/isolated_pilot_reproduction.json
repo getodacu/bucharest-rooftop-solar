@@ -1,0 +1,97 @@
+{
+  "environment": "Fresh CPython 3.12.9 venv installed from requirements.lock in an isolated temporary directory. Started from raw weather and final spatial input caches. Fresh copied scripts/config, independent Numba compilation and outputs. 4 model threads vs 8 for primary run.",
+  "commands": [
+    "uv venv --python 3.12 .venv",
+    "uv pip install --python .venv/bin/python -r requirements.lock",
+    ".venv/bin/python weather.py --source inputs/weather/series_center.json --output data/processed/weather.parquet",
+    ".venv/bin/python scripts/solar.py pilot --inventory inputs/inventory --canopy inputs/canopy/canopy_height_3m.tif --threads 4"
+  ],
+  "selected": {
+    "cell_m": 1.5,
+    "spacing_m": 4,
+    "azimuth_bins": 36,
+    "buffer_m": 500,
+    "elevation_step_deg": 0.25,
+    "albedo": 0.2,
+    "height_scenario": "central"
+  },
+  "pilot_buildings": 2540,
+  "selected_vegetated_zone": "primaverii",
+  "scientific_artifact_pairs": [
+    {
+      "path": "outputs/experiments/ambiguous_roof_bounds.csv",
+      "production_sha256": "ba620bb04408d5fe2cf8d490b1af99a18bf22901a45f964c2dd74fcbf2c35dcf",
+      "reproduction_sha256": "ba620bb04408d5fe2cf8d490b1af99a18bf22901a45f964c2dd74fcbf2c35dcf",
+      "byte_identical": true
+    },
+    {
+      "path": "outputs/experiments/ambiguous_roof_pair_metrics.csv",
+      "production_sha256": "d90e063384ff92c752f7d6f4e15dc32aca976240879cc5ccdd977dbcd9a532fe",
+      "reproduction_sha256": "d90e063384ff92c752f7d6f4e15dc32aca976240879cc5ccdd977dbcd9a532fe",
+      "byte_identical": true
+    },
+    {
+      "path": "outputs/experiments/ambiguous_roof_scenarios.parquet",
+      "production_sha256": "ba971d254483fc60cb4d858da13bdcb8dd56352c414c34602e6c2f8cb3d42ffa",
+      "reproduction_sha256": "ba971d254483fc60cb4d858da13bdcb8dd56352c414c34602e6c2f8cb3d42ffa",
+      "byte_identical": true
+    },
+    {
+      "path": "outputs/experiments/independent_ray_angles.parquet",
+      "production_sha256": "23b926084792c463265fd093abab63c17308f9122b026c89f4d3c0328a726596",
+      "reproduction_sha256": "23b926084792c463265fd093abab63c17308f9122b026c89f4d3c0328a726596",
+      "byte_identical": true
+    },
+    {
+      "path": "outputs/experiments/independent_ray_energy.csv",
+      "production_sha256": "f445aec51006e8308e23d0be33dbc127dd2b16b5fc78efc98cdd639e82b3f3d9",
+      "reproduction_sha256": "f445aec51006e8308e23d0be33dbc127dd2b16b5fc78efc98cdd639e82b3f3d9",
+      "byte_identical": true
+    },
+    {
+      "path": "outputs/experiments/pilot_by_building.parquet",
+      "production_sha256": "9bf1d2f542443a99e188ad94e0147fa2648ff14cea81511dfb95e0e9e805d8fb",
+      "reproduction_sha256": "9bf1d2f542443a99e188ad94e0147fa2648ff14cea81511dfb95e0e9e805d8fb",
+      "byte_identical": true
+    },
+    {
+      "path": "outputs/experiments/pilot_pair_metrics.csv",
+      "production_sha256": "961a3c31df2d1b6fda938e95c41926d5a8a23ef00a7854e0319df2cbad0f55aa",
+      "reproduction_sha256": "961a3c31df2d1b6fda938e95c41926d5a8a23ef00a7854e0319df2cbad0f55aa",
+      "byte_identical": true
+    },
+    {
+      "path": "outputs/experiments/pilot_reference_point_interannual.csv",
+      "production_sha256": "9c18ad4ae01656003cd3f8b71e7b6c27a129329fc8c3baa3c41cf762bd4b0476",
+      "reproduction_sha256": "9c18ad4ae01656003cd3f8b71e7b6c27a129329fc8c3baa3c41cf762bd4b0476",
+      "byte_identical": true
+    },
+    {
+      "path": "outputs/experiments/pilot_zones.parquet",
+      "production_sha256": "62634d442ee2743d596dd43afa393ef2290fb0aeb74772658491aea3df9256dc",
+      "reproduction_sha256": "62634d442ee2743d596dd43afa393ef2290fb0aeb74772658491aea3df9256dc",
+      "byte_identical": true
+    },
+    {
+      "path": "outputs/experiments/vegetation_candidates.csv",
+      "production_sha256": "9286ab564cdcfb675ff338707095905e621e5a4395ffb1d179660b9aad3850b8",
+      "reproduction_sha256": "9286ab564cdcfb675ff338707095905e621e5a4395ffb1d179660b9aad3850b8",
+      "byte_identical": true
+    },
+    {
+      "path": "data/processed/weather.parquet",
+      "production_sha256": "29d046f0890c4a3df71a253adc07ab32bb15cfbdaced4e18884f2929434cb7ea",
+      "reproduction_sha256": "29d046f0890c4a3df71a253adc07ab32bb15cfbdaced4e18884f2929434cb7ea",
+      "byte_identical": true
+    }
+  ],
+  "snapshot_code_sha256": {
+    "solar.py": "4c563cb296b9bd693ce632e672adff24a2a333c3f7d943f58f01fe2c38bd4bbd",
+    "solar_city.py": "86a835cb207db918287473f8f6aff268161d557563f89d325b9517a48cfb332d",
+    "solar_energy.py": "681bea52b73c2d952f5c6584fb6f2bc7809524b2aa88ca60221de01ceec3cb4a",
+    "solar_experiments.py": "beec26dd573c8e27fd0a50af171267451ecf71f6514ba65144c831ffecf38594",
+    "solar_geometry.py": "20f1e045310408a68ae2d935b32139d1422ac1e2bb3de086d15f741d6946b927",
+    "solar_model.py": "8bf883e7f2c1b63a9b94eeed8f4b3fac5b2222678bdf1473c5e2576e0dab8fbb"
+  },
+  "config_sha256": "2c8d84ce02b46a8fe27265f28aef9d8e3452ddaafe164da5b6a86963a9073e0a"
+}

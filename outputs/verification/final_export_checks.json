@@ -1,0 +1,153 @@
+{
+  "check_state": "final_outputs_verified",
+  "inventory_count": 174295,
+  "roof_projected_area_m2": 43193567.61878431,
+  "baseline": {
+    "records_with_values": 174295,
+    "max_closure_error_kwh_m2": 2.2737367544323206e-13
+  },
+  "files": [
+    {
+      "path": "outputs/inventory/buildings.parquet",
+      "bytes": 39503559,
+      "sha256": "a359a1fac2f2daaadc4dfc7f31c11ede94ebff1be5a1b51465ccd1b14d6f6f4b",
+      "record_count": 174295,
+      "column_count": 61,
+      "geoparquet_version": "1.1.0"
+    },
+    {
+      "path": "outputs/solar_baseline.parquet",
+      "bytes": 34393119,
+      "sha256": "80b69a8ffa81561c7cf14c447d591d6ce9fcc3f7de0f9098fbe139676ff33e9c",
+      "record_count": 174295,
+      "column_count": 28,
+      "geoparquet_version": "1.1.0"
+    },
+    {
+      "path": "outputs/solar_buildings.parquet",
+      "bytes": 168728021,
+      "sha256": "935f4b4ca9db68388f8498cabfc20271064ee27e409f3a30fa20a04e3bb23d40",
+      "record_count": 174295,
+      "column_count": 151,
+      "geoparquet_version": "1.1.0"
+    },
+    {
+      "path": "outputs/solar_facets.parquet",
+      "bytes": 131226,
+      "sha256": "373be17b8b3819ecf097969407ac11a768bf468e815580ae091fefe5d4cffdd9",
+      "record_count": 103,
+      "column_count": 76,
+      "geoparquet_version": "1.1.0"
+    },
+    {
+      "path": "outputs/inventory/obstacles.parquet",
+      "bytes": 51974910,
+      "sha256": "416bb7b92765268facf2cf9a7f7d138b2386da1df06520bfe552cfc380dd0fd1",
+      "record_count": 228694,
+      "column_count": 63,
+      "geoparquet_version": "1.1.0"
+    },
+    {
+      "path": "outputs/experiments/pilot_by_building.parquet",
+      "bytes": 5754114,
+      "sha256": "9bf1d2f542443a99e188ad94e0147fa2648ff14cea81511dfb95e0e9e805d8fb",
+      "record_count": 2540,
+      "column_count": 289,
+      "geoparquet_version": null
+    },
+    {
+      "path": "outputs/experiments/pilot_zones.parquet",
+      "bytes": 11868,
+      "sha256": "62634d442ee2743d596dd43afa393ef2290fb0aeb74772658491aea3df9256dc",
+      "record_count": 3,
+      "column_count": 4,
+      "geoparquet_version": "1.1.0"
+    },
+    {
+      "path": "outputs/experiments/holdout_by_building.parquet",
+      "bytes": 1847828,
+      "sha256": "2c6e62bbbd1f117ab92777aedd68bd914acbd918d1a1950e509c286d78c85cd7",
+      "record_count": 1461,
+      "column_count": 155,
+      "geoparquet_version": null
+    },
+    {
+      "path": "outputs/experiments/holdout_zones.parquet",
+      "bytes": 11704,
+      "sha256": "c63b7f0b35b40586f460de5f8004e280aceecabac0ffb3cd833c716ee6e9be36",
+      "record_count": 1,
+      "column_count": 4,
+      "geoparquet_version": "1.1.0"
+    },
+    {
+      "path": "outputs/solar_canopy_proximity.parquet",
+      "bytes": 9386846,
+      "sha256": "0ee84181f26ea1e9c9022a675df447b6facca9ef53a0dc33101515343752af44",
+      "record_count": 174295,
+      "column_count": 7,
+      "geoparquet_version": null
+    }
+  ],
+  "city": {
+    "baseline": {
+      "records_with_values": 174295,
+      "max_closure_error_kwh_m2": 4.547473508864641e-13
+    },
+    "block": {
+      "records_with_values": 174295,
+      "max_closure_error_kwh_m2": 6.821210263296962e-13
+    },
+    "irradiation": {
+      "records_with_values": 174295,
+      "max_closure_error_kwh_m2": 6.821210263296962e-13
+    },
+    "maximum_incident_multiplication_or_closure_error_kwh": 2.9802322387695312e-08,
+    "model_status_counts": {
+      "horizontal": 92454,
+      "block": 81840,
+      "facet": 1
+    },
+    "fallback_reason_counts": {
+      "height_scenario_span_exceeds_limit": 92448,
+      "roof_geometry_unresolved_higher_start_cells": 6
+    },
+    "records_with_outline_overlap": 556,
+    "tile_count": 206,
+    "height_rank_comparisons": 400,
+    "geometric_release_status_counts": {
+      "clear_at_raster_precision": 171048,
+      "localized_higher_start_cell_conflict": 3173,
+      "material_higher_start_cell_conflict": 74
+    },
+    "geometric_release_model_downgrades": 6
+  },
+  "tag_facets": {
+    "facets": 103,
+    "parents": 20,
+    "facets_by_scope": {
+      "linked_part": 99,
+      "whole_outline": 4
+    },
+    "projected_area_m2": 1529.7446134333568,
+    "facets_area_m2": 1614.3311814733358,
+    "facet": {
+      "records_with_values": 103,
+      "max_closure_error_kwh_m2": 2.2737367544323206e-13
+    },
+    "matched_flat": {
+      "records_with_values": 103,
+      "max_closure_error_kwh_m2": 4.547473508864641e-13
+    },
+    "unshaded_facet": {
+      "records_with_values": 103,
+      "max_closure_error_kwh_m2": 4.547473508864641e-13
+    }
+  },
+  "pilot_count": 2540,
+  "holdout_count": 1461,
+  "canopy_sidecar": {
+    "record_count": 174295,
+    "strict_positive": 164108,
+    "strict_unknown": 175
+  }
+}

@@ -1,0 +1,231 @@
+{
+  "manifest_version": 1,
+  "accessed_utc_date": "2026-11-30",
+  "recovery_history": {
+    "original_run_chronology": [
+      "An initial approximately 1.47 GB acquisition of older Romania, Portugal, and San Marino data was started, then stopped after the public 3D-GloBFP v2 tile containing Bucharest was located.",
+      "Tile 1202 was selected from the v2 world-grid index. The provider MD5 was checked against the release-linked file; no v1 fields were used in the local extract.",
+      "Some public downloads failed under the default sandbox because DNS resolution was unavailable; the required public HTTPS downloads were completed through approved HTTPS access. Per-object transfer logs do not preserve a full route and timing history."
+    ],
+    "basis": "The source files were present in the shared cache. Their file names, release metadata, local modification times, and checksums were recovered on 2026-11-30; no original per-file transfer log was retained.",
+    "replay_downloader": "scripts/fetch_ancillary_inputs.py",
+    "download_index": "config/ancillary-downloads.csv",
+    "download_method": "Public HTTPS with curl resume, SHA-256 verification, and atomic rename from .part files.",
+    "cold_cache_smoke_test": {
+      "log": "logs/ancillary-cold-network.log",
+      "verified_files": [
+        "data/raw/3dglobfp/world_grid.zip",
+        "data/raw/canopy/1203221030.geojson"
+      ],
+      "scope_note": "This smoke test verified the downloader against two small assets, not a cold download of all large raster and archive inputs."
+    }
+  },
+  "reproduction_order": [
+    "sh scripts/fetch_building_inputs.sh",
+    ".venv/bin/python scripts/extract_osm.py",
+    ".venv/bin/python scripts/fetch_ancillary_inputs.py",
+    ".venv/bin/python scripts/prepare_globfp.py",
+    ".venv/bin/python scripts/build_inventory.py --globfp data/processed/inventory/globfp.parquet",
+    ".venv/bin/python scripts/prepare_canopy.py",
+    ".venv/bin/python scripts/prepare_terrain.py --dem data/raw/copernicus-dem/Copernicus_DSM_COG_10_N44_00_E025_00_DEM.tif --dem data/raw/copernicus-dem/Copernicus_DSM_COG_10_N44_00_E026_00_DEM.tif"
+  ],
+  "sources": {
+    "globfp": {
+      "name": "3D-GloBFP, v2",
+      "modeled_year": 2020,
+      "record_created": "2025-05-22",
+      "doi": "10.5281/zenodo.15487037",
+      "record_url": "https://zenodo.org/records/15487037",
+      "citation": "Che, Y., Li, X., Liu, X., Wang, Y., Liao, W., Zheng, X., Zhang, X., Xu, X., Shi, Q., Zhu, J., Zhang, H., Yuan, H., & Dai, Y. (2025). 3D-GloBFP: the first global three-dimensional building footprint dataset (Version 2). Zenodo. https://doi.org/10.5281/zenodo.15487037",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "Yangzi Che et al. (2025), 3D-GloBFP: the first global three-dimensional building footprint dataset, v2, Zenodo, DOI 10.5281/zenodo.15487037. Modified by clipping to the Bucharest municipal boundary plus 1 km, normalizing the height field, and assigning stable local identifiers.",
+      "assets": [
+        {
+          "role": "World-grid index used to locate Bucharest tile 1202",
+          "url": "https://zenodo.org/records/15487037/files/world_grid.zip?download=1",
+          "path": "data/raw/3dglobfp/world_grid.zip",
+          "md5": "3ed15573612b1aa423c131637768db52",
+          "sha256": "c8a6047d085d643cd9c281151e5b93368a241b50df873e47ac535165877f6051"
+        },
+        {
+          "role": "Bucharest-containing source tile",
+          "tile_id": "1202",
+          "filename": "1202_25.0_43.75_26.25_45.0_BU_RO.zip",
+          "bounds_wgs84": [25.0, 43.75, 26.25, 45.0],
+          "url": "https://ndownloader.figshare.com/files/54038246",
+          "path": "data/raw/3dglobfp/1202_25.0_43.75_26.25_45.0_BU_RO.zip",
+          "md5": "ad3485b76562109489c84a8817f6f0de",
+          "sha256": "7248722397fc40abfef369388e46a60c28f6683958f8ba7395b4df3d136f24bd"
+        }
+      ],
+      "preparation": {
+        "script": "scripts/prepare_globfp.py",
+        "boundary_dependency": "data/processed/inventory/osm_features.parquet; OSM relation r377733, transformed to EPSG:3844",
+        "clip": "Keep valid polygons with positive source Height that intersect the municipal polygon buffered by 1000 m in EPSG:3844. The stored feature geometry remains the original source geometry in EPSG:4326.",
+        "identifier": "3dglobfp-v2-{tile_id}-{source_FID}-{first_12_hex_of_SHA256(raw_geometry.wkb)}-{height_rounded_to_6_decimals}",
+        "duplicate_fid_policy": "Geometry and height are both included in the stable identifier so duplicate source FIDs with different heights or geometry are retained as distinct observations.",
+        "output": "data/processed/inventory/globfp.parquet",
+        "record_count": 175345,
+        "sha256": "7a915ab7a12bb8a8edc5066e6cec33100da4596760415fdde198e3cc03c92f81",
+        "replay_evidence": "outputs/verification/ancillary_preparation_checks.json"
+      }
+    },
+    "canopy": {
+      "name": "Version 2 High Resolution Canopy Height Maps (CHMv2)",
+      "provider": "Meta and World Resources Institute (WRI)",
+      "version": "v2; 2026 registry release",
+      "resolution_m": 1.1943285669559,
+      "source_crs": "EPSG:3857",
+      "registry_url": "https://registry.opendata.aws/dataforgood-fb-forestsv2/",
+      "bucket_prefix": "s3://dataforgood-fb-data/forests/v2/global/dinov3_global_chm_v2_ml3/",
+      "cog_prefix": "https://dataforgood-fb-data.s3.amazonaws.com/forests/v2/global/dinov3_global_chm_v2_ml3/chm/",
+      "date_metadata_prefix": "https://dataforgood-fb-data.s3.amazonaws.com/forests/v2/global/dinov3_global_chm_v2_ml3/metadata/",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "Meta and World Resources Institute (WRI). 2026. Version 2 High Resolution Canopy Height Maps (CHMv2). Source imagery for CHM © 2016 Vantor. Accessed 2026-11-30. Modified by mosaic, maximum resampling, and reprojection to a cropped EPSG:3844 3 m grid with the internal validity mask preserved.",
+      "tiles": [
+        {
+          "quadkey": "1203221021",
+          "cog": "data/raw/canopy/1203221021.tif",
+          "cog_sha256": "294a9635dcab8f08af158a64f8c29102279d86026833ab10c8a906191578f6dd",
+          "metadata": "data/raw/canopy/1203221021.geojson",
+          "metadata_sha256": "2bd9a5d8de3635b81378b3f0fa0b60003c3978980e9542d76397907d2791f6e8",
+          "imagery_date_range_in_tile": ["2017-04-27", "2019-02-19"]
+        },
+        {
+          "quadkey": "1203221023",
+          "cog": "data/raw/canopy/1203221023.tif",
+          "cog_sha256": "0ca4dc389837f7a86702fe7bf020c1edaf4582c083109b2925a031cd669499dc",
+          "metadata": "data/raw/canopy/1203221023.geojson",
+          "metadata_sha256": "0eb61cee904c0246d266487ba1e963e88cd366123ae93931b68eb4817788799b",
+          "imagery_date_range_in_tile": ["2012-10-20", "2019-10-08"]
+        },
+        {
+          "quadkey": "1203221030",
+          "cog": "data/raw/canopy/1203221030.tif",
+          "cog_sha256": "7a6cae09e6c9553e7e8f6be61743870a2adab5678ee2c7058d3156ef10bcd6c1",
+          "metadata": "data/raw/canopy/1203221030.geojson",
+          "metadata_sha256": "e53a2ee8e59b7b3c6dc188405d4158422b83240b54e746d6c88c11ca556f0ef1",
+          "imagery_date_range_in_tile": ["2019-02-19", "2019-05-03"]
+        },
+        {
+          "quadkey": "1203221032",
+          "cog": "data/raw/canopy/1203221032.tif",
+          "cog_sha256": "cf4877000776efe381f89764d65c5488c7ba8a0ff6a71e56e19b53ddfa149b8f",
+          "metadata": "data/raw/canopy/1203221032.geojson",
+          "metadata_sha256": "5656db4906e87a8d6c20ab2152902ac9aa3edbb0fd87525e1f49556d6f7122b8",
+          "imagery_date_range_in_tile": ["2015-05-12", "2019-10-08"]
+        }
+      ],
+      "aoi_imagery_date_area_share_percent": {
+        "2019-02-19": 70.807,
+        "2019-05-03": 29.193
+      },
+      "aoi_date_coverage_fraction": 1.0,
+      "preparation": {
+        "script": "scripts/prepare_canopy.py",
+        "aoi": "Municipal boundary bounding box expanded by 2000 m, rounded outward to a 3 m grid",
+        "output": "data/processed/canopy/canopy_height_3m.tif",
+        "output_sha256": "2110d921adcd83277dc8afce324e691dadffda6d05d999967bad31c130de7b42",
+        "crs": "EPSG:3844",
+        "resolution_m": 3,
+        "shape_rows_cols": [8988, 8209],
+        "bounds_epsg3844": [575070, 313593, 599697, 340557],
+        "total_cells": 73782492,
+        "valid_cells": 73378454,
+        "valid_zero_policy": "Valid zero heights are retained; invalid source pixels are set to -9999.",
+        "source_mask_policy": "CHMv2 source files have an internal per-dataset validity mask and no nodata value. Warp through an alpha band; maximum resampling; mask the output where alpha is zero.",
+        "replay_evidence": "outputs/verification/ancillary_preparation_checks.json"
+      },
+      "tree_point_comparison": {
+        "script": "scripts/compare_osm_trees_canopy.py",
+        "summary": "outputs/verification/canopy_osm_tree_agreement.json",
+        "row_evidence": "outputs/verification/canopy_osm_tree_agreement.parquet",
+        "osm_points": 49139,
+        "points_excluded_inside_building_or_part": 339,
+        "isolated_points": 48800,
+        "valid_canopy_support_at_or_within_5m": 48743,
+        "supported_points_with_canopy_at_least_2m_at_point": 36656,
+        "supported_points_with_canopy_at_least_2m_within_5m": 41910,
+        "valid_tagged_heights_compared": 42562,
+        "local_canopy_max_minus_osm_height_m": {
+          "median": 2.0,
+          "mean": 1.982,
+          "p10": -6.0,
+          "p90": 11.0,
+          "mean_absolute_error": 5.757
+        },
+        "interpretation": "Source-consistency check; not independent height validation."
+      }
+    },
+    "copernicus_dem": {
+      "name": "Copernicus DEM GLO-30 Public, 2021 release",
+      "source_type": "Digital surface model including buildings, infrastructure, and vegetation",
+      "source_mission_collection_period": "TanDEM-X, 2011-2015",
+      "registry_url": "https://registry.opendata.aws/copernicus-dem/",
+      "readme_url": "https://copernicus-dem-30m.s3.amazonaws.com/readme.html",
+      "doi": "10.5270/ESA-c5d3d65",
+      "license_terms_url": "https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM",
+      "tiles": [
+        {
+          "name": "Copernicus_DSM_COG_10_N44_00_E025_00_DEM.tif",
+          "url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N44_00_E025_00_DEM/Copernicus_DSM_COG_10_N44_00_E025_00_DEM.tif",
+          "path": "data/raw/copernicus-dem/Copernicus_DSM_COG_10_N44_00_E025_00_DEM.tif",
+          "md5": "f5d0946d26b8152790eaf3cca10e7755",
+          "sha256": "4cfea870fae21cdc1f516bfb46afe76556b8058801242d6f9935c643dda31069"
+        },
+        {
+          "name": "Copernicus_DSM_COG_10_N44_00_E026_00_DEM.tif",
+          "url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N44_00_E026_00_DEM/Copernicus_DSM_COG_10_N44_00_E026_00_DEM.tif",
+          "path": "data/raw/copernicus-dem/Copernicus_DSM_COG_10_N44_00_E026_00_DEM.tif",
+          "md5": "d7ce91b4689d99034229dfad4fab1173",
+          "sha256": "253432107566bc47c8c69bd175fd0bed32320514583017df8d3b40154e0913f8"
+        }
+      ],
+      "redistribution_notice": "produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved",
+      "preparation": {
+        "script": "scripts/prepare_terrain.py",
+        "output": "data/processed/terrain/terrain_sensitivity_30m.tif",
+        "output_sha256": "be385d4e6d76dfdcecb5cf2887d57116ff1c97d2e97ab9b9b48b49c41ce79fac",
+        "crs": "EPSG:3844",
+        "resolution_m": 30,
+        "bounds_epsg3844": [575070, 313590, 599700, 340560],
+        "method": "Bilinear DSM warp; mask buffered model outlines/parts and canopy maximum >=2 m; nearest valid-cell fill; Gaussian smoothing with a 60 m sigma. It is labeled an approximate sensitivity surface, not bare-earth truth.",
+        "full_finite_coverage": true,
+        "replay_evidence": "outputs/verification/ancillary_preparation_checks.json"
+      }
+    },
+    "weather": {
+      "manifest": "data-manifest/weather.json",
+      "pvgis_terms_url": "https://joint-research-centre.ec.europa.eu/photovoltaic-geographical-information-system-pvgis/general-information/usage-conditions-data-protection_en",
+      "pvgis_citation": "European Commission Joint Research Centre, Photovoltaic Geographical Information System (PVGIS), PVGIS 5.3, accessed 2026-11-30.",
+      "sarah3_record_doi": "10.5676/EUM_SAF_CM/SARAH/V003",
+      "sarah3_license": "CC BY 4.0 by EUMETSAT CM SAF",
+      "sarah3_citation": "Pfeifroth, U., Kothe, S., Drücke, J., Trentmann, J., Schröder, M., Selbach, N., & Hollmann, R. (2023). Surface Radiation Data Set - Heliosat (SARAH) - Edition 3. Satellite Application Facility on Climate Monitoring. https://doi.org/10.5676/EUM_SAF_CM/SARAH/V003",
+      "nasa_power_access_basis": "NASA POWER's official project materials describe its globally available data as free; this establishes no-cost access, not a data reuse license.",
+      "nasa_power_access_basis_url": "https://power.larc.nasa.gov/docs/tutorials/service-data-request/api/",
+      "nasa_power_data_lineage": "POWER documents solar data as derived from satellite observations using radiative transfer models and identifies NASA CERES among its source projects; this request selected CERES SYN1deg.",
+      "nasa_power_license": "Creative Commons Attribution 4.0 International (CC BY 4.0). NASA's Registry of Open Data entry for the POWER Project states that there are no restrictions on use, access, and/or download and requests citation of POWER. NASA POWER documentation says its services, including APIs, use the common Analysis Ready Datastore and that APIs process and deliver data from that datastore.",
+      "nasa_power_license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "nasa_power_license_basis_url": "https://registry.opendata.aws/nasa-power/",
+      "nasa_power_license_reviewed_on": "2026-11-30",
+      "nasa_power_license_scope": "Applies to the POWER Project output as distributed by POWER; it does not independently license upstream source files obtained outside the project.",
+      "nasa_power_api_data_basis_url": "https://power.larc.nasa.gov/docs/services/aws/",
+      "nasa_power_monthly_source_url": "https://power.larc.nasa.gov/docs/services/api/temporal/monthly/",
+      "nasa_power_data_faq_url": "https://power.larc.nasa.gov/docs/faqs/data/",
+      "nasa_power_api_url": "https://power.larc.nasa.gov/docs/services/api/",
+      "nasa_power_reference_url": "https://power.larc.nasa.gov/docs/referencing/",
+      "nasa_power_citation": "NASA Langley Research Center, Prediction of Worldwide Energy Resources (POWER) Project, monthly API v2.10.1, CERES SYN1deg, accessed 2026-11-30."
+    },
+    "icesat2": {
+      "dataset_screened": "ATLAS/ICESat-2 L2A Global Geolocated Photon Data (ATL03), Version 7",
+      "doi": "10.5067/ATLAS/ATL03.007",
+      "source_url": "https://nsidc.org/data/atl03/versions/7",
+      "status": "No ATL03 file was acquired for this study.",
+      "review_document": "docs/icesat-review.md"
+    }
+  },
+  "sources_document": "docs/sources.md",
+  "redistribution_notice": "data-manifest/ATTRIBUTION.md"
+}

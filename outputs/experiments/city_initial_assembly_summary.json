@@ -1,0 +1,18 @@
+{
+  "building_count": 174295,
+  "tiles_complete": 206,
+  "settings_fingerprint_sha256": "e42d735c187171cabdb76fae6609c761c1b2c1e24789bfdf1e852f9bf4a0169d",
+  "wall_seconds_this_run": 589.6956895829935,
+  "wall_seconds_casting_all_completed_tiles": 587.6044203729543,
+  "casting_time_budget_pass": true,
+  "peak_rss_gib": 2.5933837890625,
+  "memory_budget_pass": true,
+  "status_counts": {
+    "horizontal": 92448,
+    "block": 81846,
+    "facet": 1
+  },
+  "holdout_aggregate_pass": true,
+  "unique_ids_verified": true,
+  "annual_seasonal_energy_closure_verified": true
+}

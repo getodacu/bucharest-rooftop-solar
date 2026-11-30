@@ -1,0 +1,38 @@
+{
+  "building_count": 174295,
+  "work_tiles": 206,
+  "canopy_flag_counts": {
+    "true": 170022,
+    "false": 4123,
+    "unknown": 150
+  },
+  "canopy_flag_counts_after_3m_building_margin": {
+    "true": 164108,
+    "false": 10012,
+    "unknown": 175
+  },
+  "buildings_with_full_canopy_raster_support_within_20m": 173989,
+  "detected_canopy_median_distance_m": 2.305273767924654,
+  "detected_canopy_median_distance_m_after_3m_building_margin": 5.397854149609763,
+  "detected_canopy_projected_roof_area_m2": 42044014.455121495,
+  "detected_canopy_projected_roof_area_m2_after_3m_building_margin": 41288532.056996666,
+  "minimum_canopy_height_m": 2,
+  "maximum_canopy_height_m": 45,
+  "maximum_distance_m": 20,
+  "raster_resolution_m": [
+    3.0,
+    3.0
+  ],
+  "nearest_distance_definition": "Planar distance from roof footprint to an observed canopy cell centre",
+  "building_mask": "Exclude canopy cells touching any mapped outline or building-part obstacle",
+  "building_margin_sensitivity_m": 3,
+  "unknown_definition": "No positive detection, plus at least one nodata cell within the query radius and half a cell diagonal",
+  "source_imagery_dates": "2019-02-19; 2019-05-03",
+  "elapsed_seconds": 14.522,
+  "outputs_and_inputs": {
+    "outputs/solar_canopy_proximity.parquet": "0ee84181f26ea1e9c9022a675df447b6facca9ef53a0dc33101515343752af44",
+    "outputs/inventory/buildings.parquet": "a359a1fac2f2daaadc4dfc7f31c11ede94ebff1be5a1b51465ccd1b14d6f6f4b",
+    "outputs/inventory/obstacles.parquet": "416bb7b92765268facf2cf9a7f7d138b2386da1df06520bfe552cfc380dd0fd1",
+    "data/processed/canopy/canopy_height_3m.tif": "2110d921adcd83277dc8afce324e691dadffda6d05d999967bad31c130de7b42"
+  }
+}

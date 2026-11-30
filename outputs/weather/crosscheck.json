@@ -1,0 +1,57 @@
+{
+  "source_rows": 166536,
+  "time_standard": "UTC",
+  "hour_minute_offset": 10,
+  "duration_per_sample_hours": 1,
+  "flagged_reconstructed_hours": 0,
+  "utc_midnight_peak_w_m2": 0.0,
+  "reflected_horizontal_peak_w_m2": 0.0,
+  "leap_days": 4,
+  "input_receipts": [
+    {
+      "path": "data/raw/weather/series_center.json",
+      "bytes": 18296980,
+      "sha256": "c6d8372a734e085d66f6c7e89776f5e6c5cb3cd7be6bdd5d4116e8e4e4f0ca33"
+    },
+    {
+      "path": "data/raw/weather/monthly_center.json",
+      "bytes": 10550,
+      "sha256": "334c590dcbe3bd80384593eda9bdc7a8653b936310d23032fb645617b8bde46c"
+    },
+    {
+      "path": "data/raw/weather/monthly_northwest.json",
+      "bytes": 10544,
+      "sha256": "2cff8dc90875b148fbcca1c69f398255774f524501431d4c2a3eadb4a5c61325"
+    },
+    {
+      "path": "data/raw/weather/monthly_southeast.json",
+      "bytes": 10547,
+      "sha256": "5e31334775179f846bd5bf12e08b478839ed6200555c54b158eab3c0cb5783fc"
+    },
+    {
+      "path": "data/raw/weather/power_monthly_center.json",
+      "bytes": 4465,
+      "sha256": "73f5be797d59a9f2ed3b047529aaab4050be526a8c32069398a83327e106b714"
+    }
+  ],
+  "matched_months": 228,
+  "central_hourly_minus_monthly_max_abs_kwh_m2": 0.005230000000011614,
+  "central_hourly_minus_monthly_mean_abs_kwh_m2": 0.0024446052631572194,
+  "annual_interannual_range_kwh_m2": [
+    1318.98138,
+    1512.68838
+  ],
+  "annual_sample_std_kwh_m2": 52.284156199142096,
+  "complete_djf_count": 18,
+  "complete_djf_range_kwh_m2": [
+    107.299,
+    167.94432999999998
+  ],
+  "mean_annual_kwh_m2": {
+    "center_hourly": 1430.9936689473684,
+    "center": 1430.997894736842,
+    "northwest": 1429.286842105263,
+    "southeast": 1432.4552631578947,
+    "power": 1405.8720368421052
+  }
+}

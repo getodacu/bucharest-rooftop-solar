@@ -1,0 +1,11 @@
+# Run from the repository root. The five requests use one connection at a time.
+url = "https://re.jrc.ec.europa.eu/api/v5_3/seriescalc?lat=44.43&lon=26.10&startyear=2005&endyear=2023&raddatabase=PVGIS-SARAH3&angle=0&aspect=0&components=1&pvcalculation=0&usehorizon=0&outputformat=json"
+output = "data/raw/weather/series_center.json"
+url = "https://re.jrc.ec.europa.eu/api/v5_3/MRcalc?lat=44.43&lon=26.10&startyear=2005&endyear=2023&raddatabase=PVGIS-SARAH3&horirrad=1&usehorizon=0&outputformat=json"
+output = "data/raw/weather/monthly_center.json"
+url = "https://re.jrc.ec.europa.eu/api/v5_3/MRcalc?lat=44.50&lon=26.04&startyear=2005&endyear=2023&raddatabase=PVGIS-SARAH3&horirrad=1&usehorizon=0&outputformat=json"
+output = "data/raw/weather/monthly_northwest.json"
+url = "https://re.jrc.ec.europa.eu/api/v5_3/MRcalc?lat=44.37&lon=26.18&startyear=2005&endyear=2023&raddatabase=PVGIS-SARAH3&horirrad=1&usehorizon=0&outputformat=json"
+output = "data/raw/weather/monthly_southeast.json"
+url = "https://power.larc.nasa.gov/api/temporal/monthly/point?parameters=ALLSKY_SFC_SW_DWN&community=RE&longitude=26.10&latitude=44.43&start=2005&end=2023&format=JSON"
+output = "data/raw/weather/power_monthly_center.json"

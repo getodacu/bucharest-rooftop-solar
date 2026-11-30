@@ -1,0 +1,10 @@
+{
+  "constant_1000_w_m2_1h_kwh_m2": 1.0,
+  "flat_unobstructed_closure": true,
+  "south_facet_beam_w_m2": 969.1394320196089,
+  "north_facet_beam_w_m2": 0.0,
+  "blocker_east_horizon_deg": 45,
+  "blocker_45_degree_shadow_length_m": 10,
+  "polygon_area_holes_and_determinism_checked": true,
+  "pyramidal_height_and_area_checked": true
+}

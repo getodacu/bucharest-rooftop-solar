@@ -1,0 +1,28 @@
+{
+  "procedure": "post_experiment_geometric_quality_control",
+  "material_higher_start_cell_minimum_projected_area_fraction": 0.5,
+  "rationale": "The shadow ray does not resolve the receiver inside the starting raster cell. When at least half of the area-weighted samples are below a higher cell, the block estimate is geometrically unresolved at production resolution.",
+  "buildings": 174295,
+  "localized_conflict_buildings": 3173,
+  "material_conflict_buildings": 74,
+  "newly_routed_to_horizontal": 6,
+  "newly_routed_projected_area_m2": 1163.3493850885443,
+  "pre_geometric_release_status_counts": {
+    "horizontal": 92448,
+    "block": 81846,
+    "facet": 1
+  },
+  "published_status_counts": {
+    "horizontal": 92454,
+    "block": 81840,
+    "facet": 1
+  },
+  "shade_fractions_clipped_for_roundoff_by_period": {
+    "annual": 332,
+    "djf": 329,
+    "mam": 295,
+    "jja": 198,
+    "son": 72
+  },
+  "published_selection_sha256": "656cd2fc53831dac71f4684cd71855a792f25f32b845c857f53d5943bbf69790"
+}

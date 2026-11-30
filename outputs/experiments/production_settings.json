@@ -1,0 +1,71 @@
+{
+  "selected": {
+    "cell_m": 1.5,
+    "spacing_m": 4,
+    "azimuth_bins": 36,
+    "buffer_m": 500,
+    "elevation_step_deg": 0.25,
+    "albedo": 0.2,
+    "height_scenario": "central"
+  },
+  "selected_vegetated_zone": "primaverii",
+  "numeric_refinements_triggered": {
+    "spacing_m": 4,
+    "cell_m": 1.5
+  },
+  "holdout_tested": true,
+  "grid_north_rotation_deg": -0.7807940064877902,
+  "city_height_stress_scenarios": [
+    "imputed_a",
+    "imputed_b",
+    "globfp_stress"
+  ],
+  "holdout_aggregate_pass": true,
+  "holdout_failures": [],
+  "holdout_supported_strata": [
+    {
+      "field": "building_class",
+      "value": "apartments",
+      "minimum_holdout_pairs": 296
+    },
+    {
+      "field": "building_class",
+      "value": "unknown",
+      "minimum_holdout_pairs": 1089
+    },
+    {
+      "field": "density_band",
+      "value": "lower",
+      "minimum_holdout_pairs": 97
+    },
+    {
+      "field": "density_band",
+      "value": "medium",
+      "minimum_holdout_pairs": 1364
+    },
+    {
+      "field": "height_band",
+      "value": "low-rise",
+      "minimum_holdout_pairs": 1005
+    },
+    {
+      "field": "height_band",
+      "value": "mid-rise",
+      "minimum_holdout_pairs": 175
+    },
+    {
+      "field": "height_band",
+      "value": "tower",
+      "minimum_holdout_pairs": 281
+    }
+  ],
+  "holdout_reference": {
+    "cell_m": 1.5,
+    "spacing_m": 4,
+    "azimuth_bins": 120,
+    "buffer_m": 850,
+    "elevation_step_deg": 0.25,
+    "albedo": 0.2,
+    "height_scenario": "central"
+  }
+}

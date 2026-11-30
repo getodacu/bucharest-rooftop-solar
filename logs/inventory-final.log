@@ -1,0 +1,58 @@
+outline: 168,438 OSM, 223,081 Overture, 168,308 matched
+part: 5,946 OSM, 5,805 Overture, 5,805 matched
+{
+  "municipality_osm_id": "r377733",
+  "municipality_area_km2": 239.03724321118204,
+  "sector_union_area_km2": 239.0372432111822,
+  "municipality_minus_sector_union_m2": 0.0,
+  "sector_union_minus_municipality_m2": 0.0,
+  "sum_pairwise_sector_overlap_m2": 0.0,
+  "sectors_valid": 6,
+  "canonical_footprint_overlap_pairs": 325,
+  "canonical_footprint_overlap_pairs_iou_gt_0_5": 14,
+  "canonical_footprint_overlap_pairs_iou_gt_0_9": 1,
+  "canonical_pairwise_intersection_m2": 78773.65041964765,
+  "crs": "EPSG:3844",
+  "obstacle_buffer_m": 1000,
+  "inventory_buildings": 174295,
+  "roof_area_m2": 43193567.61878431,
+  "buffered_obstacles": 228694,
+  "exterior_outline_obstacles": 48811,
+  "canonical_height_sources": {
+    "imputed": 92800,
+    "globfp_2020": 53431,
+    "osm_floors": 20201,
+    "osm_reported": 7698,
+    "linked_parts": 149,
+    "overture_floors": 16
+  },
+  "roof_tag_and_geometry_screen": {
+    "insufficient_tags": 174293,
+    "candidate": 1,
+    "unsupported_outline": 1
+  },
+  "part_roof_tag_and_geometry_screen": {
+    "insufficient_tags": 5796,
+    "mapped_nonroof_part": 52,
+    "candidate": 39,
+    "unsupported_outline": 14,
+    "part_top_unresolved": 11,
+    "inconsistent_top_base_rise": 1
+  },
+  "mapped_trees": 48759,
+  "tree_height_m_present": 42884,
+  "tree_crown_diameter_m_present": 1,
+  "invalid_or_excluded_features": {
+    "no_polygon_geometry": 143,
+    "invalid_polygon": 72,
+    "explicit_underground": 1
+  },
+  "globfp_path": "data/processed/inventory/globfp.parquet",
+  "globfp_matching_height_field": "height_m",
+  "globfp_buffer_extent_matches": 88665,
+  "nonreport_height_precedence": {
+    "apartments": "floors_before_globfp",
+    "other": "floors_before_globfp"
+  },
+  "run_seconds": 32.141
+}

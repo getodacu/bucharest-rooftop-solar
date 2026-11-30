@@ -1,0 +1,91 @@
+{
+  "comparison_period": [2005, 2023],
+  "projected_crs": "EPSG:3844",
+  "model_origin_lon_lat": [26.10, 44.43],
+  "core_tile_m": 1200,
+  "zone_size_m": 1200,
+  "pilot_centers_lon_lat": {
+    "lipscani": [26.1002, 44.4328],
+    "drumul_taberei": [26.0232, 44.4246]
+  },
+  "vegetated_candidates_lon_lat": {
+    "cotroceni": [26.0686, 44.4302],
+    "primaverii": [26.0916, 44.4690],
+    "vatra_luminoasa": [26.1484, 44.4401]
+  },
+  "vegetated_selection": {
+    "height_cutoff_m": 12,
+    "minimum_lowrise_fraction": 0.6,
+    "minimum_roof_count": 100,
+    "adjacency_distance_m": 20,
+    "selector": "Maximize fraction of low-rise receivers within proximity of an observed canopy or mapped tree, then count of those receivers, then lowest median height."
+  },
+  "holdout_centers_lon_lat": {
+    "tei": [26.1260, 44.4585]
+  },
+  "reserve_holdout_centers_lon_lat": {
+    "bucurestii_noi": [26.0436, 44.4879]
+  },
+  "resolution": {
+    "cell_m": 3,
+    "spacing_m": 8,
+    "azimuth_bins": 36,
+    "buffer_m": 500,
+    "elevation_step_deg": 0.25,
+    "albedo": 0.20
+  },
+  "sensitivity": {
+    "spacing_fine": {"spacing_m": 4},
+    "azimuth_fine": {"azimuth_bins": 72},
+    "raster_fine": {"cell_m": 1.5},
+    "buffer_short": {"buffer_m": 250},
+    "buffer_long": {"buffer_m": 850},
+    "height_low": {"height_scenario": "low"},
+    "height_high": {"height_scenario": "high"},
+    "imputed_heterogeneous_a": {"height_scenario": "imputed_a"},
+    "imputed_heterogeneous_b": {"height_scenario": "imputed_b"},
+    "globfp_bias_stress": {"height_scenario": "globfp_stress"}
+  },
+  "holdout_gates": {
+    "median_absolute_annual_kwh_m2": 3,
+    "p90_absolute_annual_kwh_m2": 12,
+    "median_absolute_season_kwh_m2": 2,
+    "p90_absolute_season_kwh_m2": 8,
+    "minimum_spearman": 0.92,
+    "minimum_sunny_top_quintile_overlap": 0.80,
+    "city_wall_time_budget_minutes": 45,
+    "city_peak_rss_budget_gib": 3.0
+  },
+  "holdout_reference": {"cell_m": 1.5, "spacing_m": 4, "azimuth_bins": 120, "buffer_m": 850},
+  "holdout_resolution_checks": {
+    "spacing_extra": {"spacing_m": 2},
+    "raster_extra": {"cell_m": 1}
+  },
+  "minimum_holdout_subgroup_buildings": 30,
+  "density_square_half_width_m": 150,
+  "density_bands_footprint_fraction": [0.20, 0.45],
+  "tower_height_m": 24,
+  "large_commercial_industrial_m2": 500,
+  "receiver_fallbacks": {
+    "p90_pilot_height_screen_imputed_annual_percent": 10,
+    "height_span_annual_percent": 10,
+    "height_span_season_percent": 20,
+    "roof_sample_coverage_fraction": 0.995
+  },
+  "globfp_bias_stress_reduction_m": 7.30,
+  "ambiguous_roof_scenarios": {
+    "pitches_deg": [20, 35],
+    "ridge_orientations": ["along", "across"],
+    "constraints": "Mapped gables lacking complete facet support and low-rise houses with no mapped roof shape. Require the same four dimensional scenarios to fit fixed measured or inferred total height.",
+    "per_density_height_zone_stratum": 3,
+    "dedicated_tree_sample_limit": 100
+  },
+  "tree_extremes": {
+    "minimum_gridded_canopy_m": 2,
+    "height_fallback_m": 8,
+    "crown_radius_fallback_m": 3,
+    "opaque_profile": "Full measured or assumed crowns. Applied year round as a leaf-on upper obstruction bound.",
+    "permeable_profile": "Bare buildings with no canopy attenuation. Applied year round as a leaf-off lower obstruction bound.",
+    "seasonal_assumed_opaque_fractions": [0.25, 0.25, 0.40, 0.65, 0.90, 0.90, 0.90, 0.90, 0.85, 0.60, 0.35, 0.25]
+  }
+}

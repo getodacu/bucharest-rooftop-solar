@@ -1,0 +1,103 @@
+{
+  "retrieved_utc_date": "2026-11-30",
+  "acquisition_bbox_wgs84": [25.90, 44.30, 26.29, 44.58],
+  "output_crs": "EPSG:3844",
+  "obstacle_buffer_m": 1000,
+  "inputs": [
+    {
+      "name": "OpenStreetMap Romania PBF via Geofabrik",
+      "role": ["municipality and six sector boundaries", "outlines", "building parts", "original attributes", "mapped trees and vegetation polygons"],
+      "catalog": "https://download.geofabrik.de/europe/romania.html",
+      "url": "https://download.geofabrik.de/europe/romania/romania-261101.osm.pbf",
+      "checksum_url": "https://download.geofabrik.de/europe/romania/romania-261101.osm.pbf.md5",
+      "version": "romania-261101",
+      "header_data_timestamp_utc": "2026-11-01T21:21:36Z",
+      "coverage": "Romania PBF with local Bucharest bounding extract and projected 1 km city boundary buffer",
+      "access_method": "public HTTPS, resumed-range capable PBF; original tags and identifiers cached by pyosmium",
+      "cache": "data/raw/geofabrik/romania-261101.osm.pbf",
+      "md5": "57c38c01a23619a6a48af77a581d3ad0",
+      "sha256": "846aca2193396961fa415c72f77945c9f36ca8be7fd5ee8a5c3cddb769269b47",
+      "license": "ODbL-1.0",
+      "license_url": "https://opendatacommons.org/licenses/odbl/1-0/",
+      "attribution": "© OpenStreetMap contributors, Geofabrik extract",
+      "attribution_url": "https://www.openstreetmap.org/copyright",
+      "attribute_reference": "https://wiki.openstreetmap.org/wiki/Simple_3D_Buildings",
+      "local_cache": "data/processed/inventory/osm_features.parquet",
+      "local_counts_before_municipal_selection": {
+        "outline": 247494,
+        "part": 6112,
+        "tree": 49139,
+        "vegetation": 1920,
+        "building_node": 148,
+        "admin": 50
+      }
+    },
+    {
+      "name": "Overture Maps buildings theme",
+      "role": ["primary outline inventory", "parts and native parent identifiers", "additional mapped heights and roof fields"],
+      "version": "2026-11-18.0",
+      "schema_release": "overture-schema-v2.0.0",
+      "license": "ODbL-1.0",
+      "license_url": "https://opendatacommons.org/licenses/odbl/1-0/",
+      "attribution": "Overture Maps Foundation, © OpenStreetMap contributors, Esri Community Maps contributors, Microsoft Global ML Building Footprints",
+      "attribution_url": "https://docs.overturemaps.org/attribution/#buildings",
+      "coverage": "Global release, with the WGS84 acquisition box above including the whole municipality and its 1 km obstacle buffer",
+      "access_method": "public HTTPS catalog and anonymous S3 Parquet ranges with nested bbox filter",
+      "catalog_url": "https://stac.overturemaps.org/2026-11-18.0/catalog.json",
+      "object_index_url": "https://stac.overturemaps.org/2026-11-18.0/collections.parquet",
+      "object_index_sha256": "1291c9621e79c3fa65a029621ce2474fb235dbcc10aa18e7a7f323dff3f10b1c",
+      "raw_cache": "data/raw/overture/2026-11-18.0",
+      "feature_collections": [
+        {
+          "type": "building",
+          "metadata_url": "https://stac.overturemaps.org/2026-11-18.0/buildings/building/collection.json",
+          "license_verified_from_collection": "ODbL-1.0",
+          "cache_file": "building.parquet",
+          "cache_sha256": "29c2ea3420cc9d91a8c62aa89ed4ebd9623f8a60af2f8fc6382937eee0e35420",
+          "features_before_municipal_selection": 374212,
+          "objects": [
+            "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=buildings/type=building/part-00211-3f32dfee-0b05-5ad0-8e06-59592738016e-c000.zstd.parquet",
+            "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=buildings/type=building/part-00220-51716c58-8a44-59f8-a072-5d57b2330695-c000.zstd.parquet"
+          ]
+        },
+        {
+          "type": "building_part",
+          "metadata_url": "https://stac.overturemaps.org/2026-11-18.0/buildings/building_part/collection.json",
+          "license_verified_from_collection": "ODbL-1.0",
+          "cache_file": "building_part.parquet",
+          "cache_sha256": "450cabed293e14eca444e60d91e61c55d8f5fb54b81a2924af9b1bb7736bc4cf",
+          "features_before_municipal_selection": 5971,
+          "objects": [
+            "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=buildings/type=building_part/part-00000-74dfba53-4a2a-5d69-a83d-c508588c736e-c000.zstd.parquet"
+          ]
+        }
+      ],
+      "local_upstream_versions": [
+        {"dataset": "OpenStreetMap", "versions": ["2026-11-01T00:00:00.000Z", "2026-11-07T00:00:00.000Z"], "license": "ODbL-1.0"},
+        {"dataset": "Esri Community Maps", "versions": ["2026-09-29"], "license": "CC-BY-4.0"},
+        {"dataset": "Microsoft ML Buildings", "versions": ["2026-08-11"], "license": "ODbL-1.0"}
+      ],
+      "field_provenance": "Original nested sources, Overture feature and parent IDs, height, floor, roof, outline and part fields remain in the raw extract. Each record retains its source object URL."
+    },
+    {
+      "name": "3D-GloBFP",
+      "role": ["optional matched estimated height"],
+      "version": "v2, modeled for 2020, repository created 2025-05-22",
+      "catalog": "https://zenodo.org/records/15487037",
+      "doi": "10.5281/zenodo.15487037",
+      "attribution": "Yangzi Che et al. (2025), 3D-GloBFP: the first global three-dimensional building footprint dataset, Zenodo, v2",
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "tile_id": "1202",
+      "tile_url": "https://ndownloader.figshare.com/files/54038246",
+      "tile_cache": "data/raw/3dglobfp/1202_25.0_43.75_26.25_45.0_BU_RO.zip",
+      "tile_md5": "ad3485b76562109489c84a8817f6f0de",
+      "local_cache": "data/processed/inventory/globfp.parquet",
+      "local_cache_sha256": "7a915ab7a12bb8a8edc5066e6cec33100da4596760415fdde198e3cc03c92f81",
+      "coverage": "EPSG:4326 tile bounded by 25.0E, 43.75N, 26.25E, 45.0N, clipped to the municipality plus 1 km",
+      "access_method": "Public release-linked Figshare tile via HTTPS",
+      "height_field": "Height normalized to height_m",
+      "matching_rule": "Descending IoU one-to-one matching with minimum 0.60 projected footprint IoU; raw estimate preserved and used below reported values and floor-derived estimates"
+    }
+  ]
+}

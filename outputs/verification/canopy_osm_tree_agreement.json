@@ -1,0 +1,60 @@
+{
+  "inputs": {
+    "osm_features": "data/processed/inventory/osm_features.parquet",
+    "building_and_part_footprints": "outputs/inventory/obstacles.parquet",
+    "canopy_raster": "data/processed/canopy/canopy_height_3m.tif"
+  },
+  "method": {
+    "tree_selection": "OSM feature_kind=tree (natural=tree point records from the cached Romania PBF)",
+    "building_exclusion": "Exclude a point covered by any accepted model obstacle outline or building part; boundary points count as covered.",
+    "validity": "Use the model-ready CHMv2 raster mask; nodata is not a canopy zero.",
+    "local_match": "Maximum valid CHMv2 cell-centre height in a 5 m Euclidean radius; detection threshold 2 m.",
+    "height_agreement": "For valid OSM height tags, compare parsed height with local valid canopy maximum within 5 m; canopy minus OSM is the signed error.",
+    "interpretation": "An isolated source agreement check, not an independent measurement of tree or roof height."
+  },
+  "counts": {
+    "osm_tree_points": 49139,
+    "excluded_inside_building_or_part": 339,
+    "isolated_tree_points": 48800,
+    "valid_canopy_at_point": 48743,
+    "valid_canopy_within_5m": 48743,
+    "canopy_ge_2m_at_point": 36656,
+    "canopy_ge_2m_within_5m": 41910,
+    "tagged_height_points": 42562,
+    "tagged_heights_with_valid_canopy_within_5m": 42562
+  },
+  "fractions": {
+    "valid_canopy_at_point_of_isolated_trees": 0.9988319672131147,
+    "valid_canopy_within_5m_of_isolated_trees": 0.9988319672131147,
+    "canopy_ge_2m_at_point_of_valid_points": 0.7520259319286872,
+    "canopy_ge_2m_within_5m_of_supported_trees": 0.8598157684180292
+  },
+  "canopy_height_at_point_m": {
+    "n": 48743,
+    "median": 8.0,
+    "p10": 0.0,
+    "p90": 17.0,
+    "mean": 7.936975565722258
+  },
+  "local_canopy_max_within_5m_m": {
+    "n": 48743,
+    "median": 11.0,
+    "p10": 0.0,
+    "p90": 18.0,
+    "mean": 10.1724555320764
+  },
+  "local_canopy_minus_tag_height_error_m": {
+    "n": 42562,
+    "median": 2.0,
+    "p10": -6.0,
+    "p90": 11.0,
+    "mean": 1.9822376768009022
+  },
+  "tag_height_vs_local_canopy_absolute_error_m": {
+    "n": 42562,
+    "median": 5.0,
+    "p10": 1.0,
+    "p90": 12.0,
+    "mean": 5.756966307974249
+  }
+}

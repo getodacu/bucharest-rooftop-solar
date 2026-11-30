@@ -1,0 +1,18 @@
+# Solar weather in Bucharest
+
+At 44.43° N, 26.10° E, the 2005–2023 mean annual horizontal irradiation was **1,431.0 kWh/m²**. Winter contributed 9.7% and summer 41.0%. The annual totals ranged from 1,319.0 to 1,512.7 kWh/m², with a sample standard deviation of 52.3 kWh/m². Across the 18 complete winters, December through February totals ranged from 107.3 to 167.9 kWh/m². These ranges describe weather variability at one site with the receiving surface held horizontal.
+
+| Horizontal resource (kWh/m²) | DJF | MAM | JJA | SON | Year |
+|---|---:|---:|---:|---:|---:|
+| PVGIS centre, integrated hourly | 138.2 | 436.4 | 586.4 | 269.9 | 1,431.0 |
+| PVGIS northwest, monthly | 142.9 | 434.3 | 582.5 | 269.6 | 1,429.3 |
+| PVGIS southeast, monthly | 132.8 | 438.0 | 591.1 | 270.5 | 1,432.5 |
+| NASA POWER centre, monthly | 140.6 | 432.2 | 571.8 | 261.2 | 1,405.9 |
+
+The central PVGIS-SARAH3 series contains 166,536 consecutive hourly observations, four leap days and zero source-flagged reconstructed hours. The API returns beam and diffuse irradiance on a horizontal surface in W/m². The reflected component on this surface is zero. We used the native UTC observation time, ten minutes past each hour, for solar position and gave each observation a one-hour weight. Each complete calendar year's monthly energy is the sum of its hourly watts per square metre divided by 1,000. The four season normals sum the corresponding monthly means. The interannual DJF range uses December from the preceding year. The mean absolute difference between the calculated geometric solar elevation and the source's sun height during beam-positive hours was 0.11°. One positive observation below the geometric horizon contributed 0.001 kWh/m² to the annual normal.
+
+The central PVGIS monthly endpoint uses the same radiation database, period, coordinates and disabled horizon. Across 228 months its largest absolute difference from the independently integrated hourly series was 0.0053 kWh/m² (rounded up). The northwest and southeast queries sampled the same product at different positions. The greatest seasonal departure from the central point was −3.9% in winter in the southeast. Both annual departures were under 0.13%. These checks support a common central weather series under the study's annual 2% and seasonal 5% tolerances. Three points do not measure every weather cell in the municipality. [Weather design](../config/weather-design.md)
+
+The NASA POWER comparison uses the CERES SYN1deg product at the same requested coordinates. We multiplied each local-solar-time monthly mean in kWh/m²/day by the number of calendar days in that month and matched all 228 year-months to PVGIS. POWER's mean annual value was 25.1 kWh/m² (1.76%) lower, with the largest absolute seasonal difference in summer (−14.6 kWh/m²). The products have different spatial resolution, temporal conventions and estimation methods. Agreement between regional products cannot validate individual roof exposures. [Public requests](../config/weather-downloads.curl) · [Cached file identities](../data-manifest/weather.json)
+
+For tilted receivers, the direct-normal conversion used a lower bound of 3° on solar elevation in its denominator. The 572 beam-positive observations below that elevation contributed 0.130 kWh/m² of horizontal beam per average year. Including diffuse light, all observations below 3° contributed 1.028 kWh/m² per year. The largest inferred direct-normal irradiance was 983.6 W/m², below the 1,400 W/m² cap. Horizontal receivers use the source beam directly. [Weather processing](../scripts/weather.py) · [Incidence calculation](../scripts/solar_energy.py)

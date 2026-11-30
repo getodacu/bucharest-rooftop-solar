@@ -1,0 +1,13 @@
+relative_path,sha256,url
+3dglobfp/world_grid.zip,c8a6047d085d643cd9c281151e5b93368a241b50df873e47ac535165877f6051,https://zenodo.org/records/15487037/files/world_grid.zip?download=1
+3dglobfp/1202_25.0_43.75_26.25_45.0_BU_RO.zip,7248722397fc40abfef369388e46a60c28f6683958f8ba7395b4df3d136f24bd,https://ndownloader.figshare.com/files/54038246
+canopy/1203221021.tif,294a9635dcab8f08af158a64f8c29102279d86026833ab10c8a906191578f6dd,https://dataforgood-fb-data.s3.amazonaws.com/forests/v2/global/dinov3_global_chm_v2_ml3/chm/1203221021.tif
+canopy/1203221021.geojson,2bd9a5d8de3635b81378b3f0fa0b60003c3978980e9542d76397907d2791f6e8,https://dataforgood-fb-data.s3.amazonaws.com/forests/v2/global/dinov3_global_chm_v2_ml3/metadata/1203221021.geojson
+canopy/1203221023.tif,0ca4dc389837f7a86702fe7bf020c1edaf4582c083109b2925a031cd669499dc,https://dataforgood-fb-data.s3.amazonaws.com/forests/v2/global/dinov3_global_chm_v2_ml3/chm/1203221023.tif
+canopy/1203221023.geojson,0eb61cee904c0246d266487ba1e963e88cd366123ae93931b68eb4817788799b,https://dataforgood-fb-data.s3.amazonaws.com/forests/v2/global/dinov3_global_chm_v2_ml3/metadata/1203221023.geojson
+canopy/1203221030.tif,7a6cae09e6c9553e7e8f6be61743870a2adab5678ee2c7058d3156ef10bcd6c1,https://dataforgood-fb-data.s3.amazonaws.com/forests/v2/global/dinov3_global_chm_v2_ml3/chm/1203221030.tif
+canopy/1203221030.geojson,e53a2ee8e59b7b3c6dc188405d4158422b83240b54e746d6c88c11ca556f0ef1,https://dataforgood-fb-data.s3.amazonaws.com/forests/v2/global/dinov3_global_chm_v2_ml3/metadata/1203221030.geojson
+canopy/1203221032.tif,cf4877000776efe381f89764d65c5488c7ba8a0ff6a71e56e19b53ddfa149b8f,https://dataforgood-fb-data.s3.amazonaws.com/forests/v2/global/dinov3_global_chm_v2_ml3/chm/1203221032.tif
+canopy/1203221032.geojson,5656db4906e87a8d6c20ab2152902ac9aa3edbb0fd87525e1f49556d6f7122b8,https://dataforgood-fb-data.s3.amazonaws.com/forests/v2/global/dinov3_global_chm_v2_ml3/metadata/1203221032.geojson
+copernicus-dem/Copernicus_DSM_COG_10_N44_00_E025_00_DEM.tif,4cfea870fae21cdc1f516bfb46afe76556b8058801242d6f9935c643dda31069,https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N44_00_E025_00_DEM/Copernicus_DSM_COG_10_N44_00_E025_00_DEM.tif
+copernicus-dem/Copernicus_DSM_COG_10_N44_00_E026_00_DEM.tif,253432107566bc47c8c69bd175fd0bed32320514583017df8d3b40154e0913f8,https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N44_00_E026_00_DEM/Copernicus_DSM_COG_10_N44_00_E026_00_DEM.tif

@@ -1,0 +1,4 @@
+zone,canopy_selection_source,building_count,median_height_m,lowrise_fraction,lowrise_roofs_canopy_adjacent,fraction_lowrise_canopy_adjacent,valid_observed_canopy_fraction,ground_canopy_fraction,footprint_coverage_fraction,selected
+cotroceni,observed,1166,6.3,0.6895368782161235,796,0.9900497512437811,1.0,0.4430335882775179,0.22713193540790919,False
+primaverii,observed,598,6.0,0.6889632107023411,412,1.0,1.0,0.5134773891735354,0.117775881663135,True
+vatra_luminoasa,observed,1260,6.6,0.7952380952380952,997,0.9950099800399201,1.0,0.3540135145169674,0.25945704019569693,False

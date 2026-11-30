@@ -1,0 +1,27 @@
+{
+  "check_state": "baseline_verified",
+  "inventory_count": 174295,
+  "roof_projected_area_m2": 43193567.61878431,
+  "baseline": {
+    "records_with_values": 174295,
+    "max_closure_error_kwh_m2": 2.2737367544323206e-13
+  },
+  "files": [
+    {
+      "path": "outputs/inventory/buildings.parquet",
+      "bytes": 39503559,
+      "sha256": "a359a1fac2f2daaadc4dfc7f31c11ede94ebff1be5a1b51465ccd1b14d6f6f4b",
+      "record_count": 174295,
+      "column_count": 61,
+      "geoparquet_version": "1.1.0"
+    },
+    {
+      "path": "outputs/solar_baseline.parquet",
+      "bytes": 34393119,
+      "sha256": "80b69a8ffa81561c7cf14c447d591d6ce9fcc3f7de0f9098fbe139676ff33e9c",
+      "record_count": 174295,
+      "column_count": 28,
+      "geoparquet_version": "1.1.0"
+    }
+  ]
+}

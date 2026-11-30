@@ -1,0 +1,32 @@
+{
+  "globfp": {
+    "reference_file": "data/processed/inventory/globfp.parquet",
+    "replayed_file": "/private/tmp/bucharest-ancillary-repeat.cVgeap/globfp.parquet",
+    "reference_sha256": "7a915ab7a12bb8a8edc5066e6cec33100da4596760415fdde198e3cc03c92f81",
+    "replayed_sha256": "7a915ab7a12bb8a8edc5066e6cec33100da4596760415fdde198e3cc03c92f81",
+    "byte_identical": true,
+    "records": 175345
+  },
+  "canopy": {
+    "reference_file": "data/processed/canopy/canopy_height_3m.tif",
+    "replayed_file": "/private/tmp/bucharest-ancillary-repeat.cVgeap/canopy_height_3m.tif",
+    "reference_sha256": "2110d921adcd83277dc8afce324e691dadffda6d05d999967bad31c130de7b42",
+    "replayed_sha256": "a0933fa08dc34ab60eb1394bf7ebcab4ad20cee76e925a7eb05b78d3af5f4db7",
+    "byte_identical": false,
+    "tested_cells": 73782492,
+    "valid_cells": 73378454,
+    "different_cells": 0,
+    "same_grid_mask_values_and_metadata": true
+  },
+  "terrain": {
+    "reference_file": "data/processed/terrain/terrain_sensitivity_30m.tif",
+    "replayed_file": "/private/tmp/bucharest-ancillary-repeat.cVgeap/terrain_sensitivity_30m.tif",
+    "reference_sha256": "be385d4e6d76dfdcecb5cf2887d57116ff1c97d2e97ab9b9b48b49c41ce79fac",
+    "replayed_sha256": "be385d4e6d76dfdcecb5cf2887d57116ff1c97d2e97ab9b9b48b49c41ce79fac",
+    "byte_identical": true,
+    "tested_cells": 738079,
+    "valid_cells": 738079,
+    "different_cells": 0,
+    "same_grid_mask_values_and_metadata": true
+  }
+}

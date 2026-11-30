@@ -1,0 +1,23 @@
+{
+  "initial_pipeline_fingerprint": "e42d735c187171cabdb76fae6609c761c1b2c1e24789bfdf1e852f9bf4a0169d",
+  "staged_pipeline_fingerprint": "1a6ad4e69e542312720f30c8721ca9c1933766f8779f859765a43250acab39eb",
+  "changed_orchestration_scripts": [
+    "scripts/solar.py",
+    "scripts/solar_city.py"
+  ],
+  "numeric_routines_and_input_file_hashes_unchanged": true,
+  "replayed_tile": "490_272",
+  "replayed_building_count": 1966,
+  "exact_all_column_comparison_pass": true,
+  "cached_tile_sha256": "44411fcf7f558b600e67dfcd36b2ed48004d38d0c4c0e0820b5ca718b73ad197",
+  "replayed_tile_sha256": "44411fcf7f558b600e67dfcd36b2ed48004d38d0c4c0e0820b5ca718b73ad197",
+  "migrated_tiles": 206,
+  "tile_collection_sha256_before_and_after": "b5f744859b52b9d97f5db07bc203ecff4a98267819ae1b52f7235e16082ac52d",
+  "automatic_release_sha256": "935f4b4ca9db68388f8498cabfc20271064ee27e409f3a30fa20a04e3bb23d40",
+  "automatic_repeated_release_sha256": "935f4b4ca9db68388f8498cabfc20271064ee27e409f3a30fa20a04e3bb23d40",
+  "automatic_qc_applied": true,
+  "published_artifact_bytes_identical": true,
+  "all_tiles_resumed": 206,
+  "initial_tiles_resumed": 6,
+  "remaining_staged_file": false
+}
