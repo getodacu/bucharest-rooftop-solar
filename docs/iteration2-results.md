@@ -1,5 +1,9 @@
 # Bucharest rooftop irradiation across all six sectors
 
+[Explore the interactive Bucharest Solar Atlas](../outputs/iteration2/bucharest-solar-atlas.html). Choose a period and a layer, then select a 400 m cell to inspect its buildings. The overview gives the median irradiation among supported roofs, the share of mapped roofs with support, or the share of ranked roofs on the stable shortlist. At building scale each footprint shows its period-specific result, screening status and building ID.
+
+To rebuild the standalone offline map from the local iteration 2 building release, sector and rank tables, inventory boundaries and vegetation, and pinned Romania OSM extract, run `.venv/bin/python scripts/build_solar_atlas.py` from the repository root. The HTML embeds its data, Leaflet 1.9.4 and source credits.
+
 ## What changed
 
 The first study already covered the municipality. This iteration tests where its shadow calculation transfers, how trees change a shortlist, and which roofs can support an estimate for a particular season or the year. Both releases use the same 174,295 building IDs, 43.19 km² of projected roof area, external obstruction inventory and 2005–2023 hourly PVGIS weather. Differences between releases therefore describe changes in the model and its screening rules. The quantity is incident solar irradiation in kWh/m². Converting it to electrical output would require panel layout, efficiency and system losses. [Research plan](citywide-iteration-2.md) · [First release](research-report.md)

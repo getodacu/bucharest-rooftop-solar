@@ -22,3 +22,4 @@ logs/*
 !logs/inventory-reproduction.log
 !logs/solar_city.log
 !logs/solar_self_test.log
+paper/*

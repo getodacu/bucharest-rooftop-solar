@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bucharest Solar Atlas</title>
+<style><!--LEAFLET_CSS--></style><style><!--CSS--></style>
+</head>
+<body>
+<header>
+  <div class="brand"><span class="sunmark" aria-hidden="true">☀</span><h1>Bucharest Solar Atlas</h1></div>
+  <div class="header-actions"><button id="mobile-layers" aria-controls="controls" aria-expanded="false">Layers</button><button id="notes-open">Study notes</button></div>
+</header>
+<main>
+  <aside id="controls" aria-label="Map settings">
+    <div class="side-top"><h2>Map layers</h2><button id="mobile-close" aria-label="Close layers">×</button></div>
+    <fieldset id="themes"><legend class="sr">Result layer</legend>
+      <label class="theme"><input type="radio" name="theme" value="energy" checked><span class="swatch solar"></span><span><strong>Solar irradiation</strong><small>Incoming energy per m²</small></span><span class="indicator"></span></label>
+      <label class="theme"><input type="radio" name="theme" value="support"><span class="swatch coverage"></span><span><strong>Estimate coverage</strong><small>Roofs with a shaded estimate</small></span><span class="indicator"></span></label>
+      <label class="theme"><input type="radio" name="theme" value="sunny"><span class="swatch shortlist"></span><span><strong>Consistently sunny roofs</strong><small>Sector top fifth across 18 scenarios</small></span><span class="indicator"></span></label>
+    </fieldset>
+    <label class="control-title" for="period">Study period</label>
+    <select id="period"><option>Annual</option><option>Winter · Dec–Feb</option><option>Spring · Mar–May</option><option>Summer · Jun–Aug</option><option>Autumn · Sep–Nov</option></select>
+    <fieldset class="overlays"><legend>Map overlays</legend>
+      <label><input id="boundaries" type="checkbox" checked> Sector boundaries</label>
+      <label><input id="labels" type="checkbox" checked> Place and street names</label>
+    </fieldset>
+    <section class="totals" aria-labelledby="totals-title"><h3 id="totals-title">Citywide results</h3>
+      <dl><div><dt>Mapped buildings</dt><dd id="roof-count">—</dd></div><div><dt>Shaded estimates</dt><dd id="supported-count">—</dd></div><div><dt>Consistently sunny</dt><dd id="sunny-count">—</dd></div></dl>
+    </section>
+  </aside>
+  <section class="map-wrap" aria-label="Interactive rooftop solar map">
+    <div id="map" aria-label="Map of Bucharest. Use arrow keys to pan, plus and minus to zoom, and Enter to inspect the centre."></div>
+    <label class="location"><span aria-hidden="true">⌖</span><select id="place" aria-label="Go to a sector or neighbourhood"><option value="">Go to a place…</option><option value="city">All Bucharest</option></select></label>
+    <div id="map-state" role="status">Loading the atlas…</div>
+    <section class="legend" id="legend" aria-label="Map legend"></section>
+  </section>
+</main>
+<dialog id="notes"><div class="dialog-top"><h2>Study notes</h2><button id="notes-close" aria-label="Close study notes">×</button></div>
+  <p>This atlas maps the second Bucharest rooftop irradiation study. It applies 2005–2023 weather to a November 2026 inventory and measures the solar energy reaching a roof surface in kWh/m². Estimating electricity production requires panel layout, efficiency and system losses.</p>
+  <h3>Reading the map</h3><p>Each 400 m hexagon includes buildings whose interior reference points fall inside it. Irradiation is the median among roofs with a supported shaded estimate for the selected period. Each roof has equal weight. Colour breaks are citywide quintiles, calculated separately for cells and roofs in each period.</p>
+  <p>Coverage uses all mapped roofs as its denominator. The sunny share uses only eligible flat roofs ranked within their sector. A roof qualifies for the shortlist if it stays in the top fifth under all six height settings and three canopy assumptions. Empty areas between cells contain no mapped building reference points.</p>
+  <h3>At roof scale</h3><p>Click a footprint to see its ID, projected area, selected shading model and period result. The four seasons are screened independently of the annual result. Roof geometry, estimated heights and the 2019 canopy imagery affect the estimates. Independent measurements on the same roof planes remain unavailable.</p>
+  <details><summary>Data credits and licences</summary><div class="notice"><!--NOTICE--></div></details>
+  <details><summary>Leaflet 1.9.4 licence</summary><pre><!--LICENSE--></pre></details>
+</dialog>
+<noscript>This interactive atlas requires JavaScript.</noscript>
+<script type="application/json" id="meta"><!--META--></script>
+<script type="application/octet-stream" id="context"><!--CONTEXT--></script>
+<script type="application/octet-stream" id="cells"><!--CELLS--></script>
+<!--CHUNKS-->
+<script><!--LEAFLET_JS--></script>
+<script><!--JS--></script>
+</body></html>

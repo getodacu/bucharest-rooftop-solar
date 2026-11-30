@@ -8,6 +8,7 @@ The second release compares building shadows and tree canopy across all **174,29
 
 | Iteration 2 product | Use |
 |---|---|
+| [Open the interactive Bucharest Solar Atlas](outputs/iteration2/bucharest-solar-atlas.html) | Switch between irradiation, shaded-estimate coverage and consistently sunny roofs for any season or the full year. Select a 400 m cell to inspect individual buildings. The HTML file works offline in a current browser. |
 | [Building estimates and scenario ranges](outputs/iteration2/solar_buildings.parquet) | Use `screened_shaded_annual_kwh_m2` for annual screening, `estimate_model` for the coherent monthly series, and `stable_sunniest_fifth_annual` for a scenario-tested sector shortlist. |
 | [Sector transitions](outputs/experiments/iteration2_release_sector_period.csv) · [Annual map](outputs/figures/iteration2_sector_annual_support.png) | Compare newly supported, lost and unresolved roofs by count and projected area. |
 | [Copernicus height matches](outputs/iteration2/height_bbh_city_matches.parquet) · [Source notes](docs/iteration2-sources.md) | Join by `building_id` for cell counts, median heights and within-roof variation. |
