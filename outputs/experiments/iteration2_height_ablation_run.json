@@ -1,0 +1,29 @@
+{
+  "geometry_comparable_roofs_by_case": {
+    "bbh_80": 9124,
+    "bbh_full": 9124,
+    "lower_uncertain": 9125,
+    "restore_mapped_heights": 9122
+  },
+  "same_weather": "PVGIS SARAH3 2005\u20132023",
+  "settings": {
+    "cell_m": 1.5,
+    "spacing_m": 4,
+    "azimuth_bins": 36,
+    "buffer_m": 500,
+    "elevation_step_deg": 0.25,
+    "albedo": 0.2,
+    "height_scenario": "central"
+  },
+  "receiver_only": "Change the receiver and its own volumes. Every other parent remains in the reference state.",
+  "caster_only": "Change every other parent as specified by the intervention. Each receiver retains its own volumes.",
+  "joint": "Apply the intervention to the receiver and every other parent.",
+  "lower_uncertain": "Move uncertain outlines and eligible linked heights to the existing lower bound; retain independently reported heights. Diagnostic one-direction stress.",
+  "restore_mapped_heights": "Restore mapped canonical heights after masking both copies and dependent parts. Exterior and independently mapped part heights remain in both scenes. The resulting shifts compare mapped agreement scenarios.",
+  "comparable_geometry": "All four scenes meet the published roof area sampling and material higher-start-cell checks.",
+  "deployment": "Sensitivity and shared mapping agreement only. No published height changes.",
+  "result_sha256": "677dc576131e3772da685b30bacfa84ce33e81992bf8122ece2fbed8882f443e",
+  "comparison_table_sha256": "d8505019169f9c1b71bd8d9a3c9b394392d692e99ab13505c91193ff84f4119d",
+  "bbh": "Use the satellite-derived pixel median for canonical imputed or GloBFP heights. Apply matching updates to receiver tops, residual outlines and parts inheriting the parent height. Measured/floor heights, exterior casters and independently mapped part heights retained. Input-vintage and calibration limits remain; effects are diagnostic central substitutions.",
+  "bbh_input_matches_sha256": "301fe8043c587428cfac64e086a1d5f233de8c9d81720ba1ae719c2f79aa2bdd"
+}

@@ -1,0 +1,279 @@
+{
+  "scope": "Supplementary mapped-label transfer test. Original two-per-sector holdouts retained separately.",
+  "fit_exclusion": "Entire test sector plus 850 m halo and 5 m raster margin, original development and holdout scene buffers, and source/parent aliases remain excluded from training in each fold.",
+  "clusters": "1.2 km production tiles; separated count greedily selects at least five-control tiles with pairwise disjoint 850 m padded bounds, ordered by control count.",
+  "decision_scope": "Additional mapped agreement evidence. The main frozen spatial holdout remains the release decision case.",
+  "folds": [
+    {
+      "sector": 1,
+      "fit_labels": 2583,
+      "test_labels": 521,
+      "withheld_parent_ids": 120841,
+      "test_tiles": 39,
+      "tested_tiles_with_local_matches": 4,
+      "bbh_fitted_ranges": [
+        {
+          "method": "bbh_full",
+          "roof_size_m2": "250\u2013599",
+          "calibration_labels": 72,
+          "offset_low_m": -4.0,
+          "offset_high_m": 22.125000000000007
+        },
+        {
+          "method": "bbh_full",
+          "roof_size_m2": "600+",
+          "calibration_labels": 410,
+          "offset_low_m": -6.0,
+          "offset_high_m": 33.0
+        },
+        {
+          "method": "bbh_80",
+          "roof_size_m2": "100\u2013249",
+          "calibration_labels": 109,
+          "offset_low_m": -4.8,
+          "offset_high_m": 8.0
+        },
+        {
+          "method": "bbh_80",
+          "roof_size_m2": "250\u2013599",
+          "calibration_labels": 296,
+          "offset_low_m": -4.5,
+          "offset_high_m": 18.5
+        },
+        {
+          "method": "bbh_80",
+          "roof_size_m2": "600+",
+          "calibration_labels": 552,
+          "offset_low_m": -6.0,
+          "offset_high_m": 29.724999999999966
+        }
+      ]
+    },
+    {
+      "sector": 2,
+      "fit_labels": 1762,
+      "test_labels": 5317,
+      "withheld_parent_ids": 113202,
+      "test_tiles": 25,
+      "tested_tiles_with_local_matches": 2,
+      "bbh_fitted_ranges": [
+        {
+          "method": "bbh_full",
+          "roof_size_m2": "250\u2013599",
+          "calibration_labels": 84,
+          "offset_low_m": -4.85,
+          "offset_high_m": 23.124999999999986
+        },
+        {
+          "method": "bbh_full",
+          "roof_size_m2": "600+",
+          "calibration_labels": 546,
+          "offset_low_m": -6.0,
+          "offset_high_m": 30.75
+        },
+        {
+          "method": "bbh_80",
+          "roof_size_m2": "100\u2013249",
+          "calibration_labels": 97,
+          "offset_low_m": -5.199999999999999,
+          "offset_high_m": 9.199999999999989
+        },
+        {
+          "method": "bbh_80",
+          "roof_size_m2": "250\u2013599",
+          "calibration_labels": 346,
+          "offset_low_m": -4.375,
+          "offset_high_m": 19.5
+        },
+        {
+          "method": "bbh_80",
+          "roof_size_m2": "600+",
+          "calibration_labels": 709,
+          "offset_low_m": -5.800000000000001,
+          "offset_high_m": 27.30000000000001
+        }
+      ]
+    },
+    {
+      "sector": 3,
+      "fit_labels": 2797,
+      "test_labels": 242,
+      "withheld_parent_ids": 95654,
+      "test_tiles": 24,
+      "tested_tiles_with_local_matches": 9,
+      "bbh_fitted_ranges": [
+        {
+          "method": "bbh_full",
+          "roof_size_m2": "250\u2013599",
+          "calibration_labels": 84,
+          "offset_low_m": -4.0,
+          "offset_high_m": 20.69999999999999
+        },
+        {
+          "method": "bbh_full",
+          "roof_size_m2": "600+",
+          "calibration_labels": 527,
+          "offset_low_m": -5.0,
+          "offset_high_m": 33.69999999999999
+        },
+        {
+          "method": "bbh_80",
+          "roof_size_m2": "100\u2013249",
+          "calibration_labels": 118,
+          "offset_low_m": -4.574999999999999,
+          "offset_high_m": 8.0
+        },
+        {
+          "method": "bbh_80",
+          "roof_size_m2": "250\u2013599",
+          "calibration_labels": 353,
+          "offset_low_m": -4.0,
+          "offset_high_m": 18.799999999999955
+        },
+        {
+          "method": "bbh_80",
+          "roof_size_m2": "600+",
+          "calibration_labels": 680,
+          "offset_low_m": -4.024999999999999,
+          "offset_high_m": 33.0
+        }
+      ]
+    },
+    {
+      "sector": 4,
+      "fit_labels": 2549,
+      "test_labels": 471,
+      "withheld_parent_ids": 93503,
+      "test_tiles": 28,
+      "tested_tiles_with_local_matches": 1,
+      "bbh_fitted_ranges": [
+        {
+          "method": "bbh_full",
+          "roof_size_m2": "250\u2013599",
+          "calibration_labels": 63,
+          "offset_low_m": -4.0,
+          "offset_high_m": 18.799999999999997
+        },
+        {
+          "method": "bbh_full",
+          "roof_size_m2": "600+",
+          "calibration_labels": 445,
+          "offset_low_m": -4.5,
+          "offset_high_m": 36.799999999999955
+        },
+        {
+          "method": "bbh_80",
+          "roof_size_m2": "100\u2013249",
+          "calibration_labels": 105,
+          "offset_low_m": -4.0,
+          "offset_high_m": 8.0
+        },
+        {
+          "method": "bbh_80",
+          "roof_size_m2": "250\u2013599",
+          "calibration_labels": 277,
+          "offset_low_m": -4.0,
+          "offset_high_m": 15.199999999999989
+        },
+        {
+          "method": "bbh_80",
+          "roof_size_m2": "600+",
+          "calibration_labels": 568,
+          "offset_low_m": -4.0,
+          "offset_high_m": 34.0
+        }
+      ]
+    },
+    {
+      "sector": 5,
+      "fit_labels": 2552,
+      "test_labels": 181,
+      "withheld_parent_ids": 98594,
+      "test_tiles": 20,
+      "tested_tiles_with_local_matches": 9,
+      "bbh_fitted_ranges": [
+        {
+          "method": "bbh_full",
+          "roof_size_m2": "250\u2013599",
+          "calibration_labels": 63,
+          "offset_low_m": -4.0,
+          "offset_high_m": 23.249999999999996
+        },
+        {
+          "method": "bbh_full",
+          "roof_size_m2": "600+",
+          "calibration_labels": 455,
+          "offset_low_m": -7.0,
+          "offset_high_m": 32.14999999999998
+        },
+        {
+          "method": "bbh_80",
+          "roof_size_m2": "100\u2013249",
+          "calibration_labels": 94,
+          "offset_low_m": -4.175,
+          "offset_high_m": 8.349999999999994
+        },
+        {
+          "method": "bbh_80",
+          "roof_size_m2": "250\u2013599",
+          "calibration_labels": 252,
+          "offset_low_m": -4.0,
+          "offset_high_m": 22.724999999999994
+        },
+        {
+          "method": "bbh_80",
+          "roof_size_m2": "600+",
+          "calibration_labels": 565,
+          "offset_low_m": -6.0,
+          "offset_high_m": 28.5
+        }
+      ]
+    },
+    {
+      "sector": 6,
+      "fit_labels": 2057,
+      "test_labels": 966,
+      "withheld_parent_ids": 107754,
+      "test_tiles": 31,
+      "tested_tiles_with_local_matches": 3,
+      "bbh_fitted_ranges": [
+        {
+          "method": "bbh_full",
+          "roof_size_m2": "250\u2013599",
+          "calibration_labels": 38,
+          "offset_low_m": -5.075,
+          "offset_high_m": 25.0
+        },
+        {
+          "method": "bbh_full",
+          "roof_size_m2": "600+",
+          "calibration_labels": 337,
+          "offset_low_m": -7.199999999999999,
+          "offset_high_m": 32.599999999999994
+        },
+        {
+          "method": "bbh_80",
+          "roof_size_m2": "100\u2013249",
+          "calibration_labels": 57,
+          "offset_low_m": -3.1999999999999997,
+          "offset_high_m": 5.599999999999987
+        },
+        {
+          "method": "bbh_80",
+          "roof_size_m2": "250\u2013599",
+          "calibration_labels": 147,
+          "offset_low_m": -5.0,
+          "offset_high_m": 19.399999999999977
+        },
+        {
+          "method": "bbh_80",
+          "roof_size_m2": "600+",
+          "calibration_labels": 393,
+          "offset_low_m": -7.0,
+          "offset_high_m": 29.299999999999955
+        }
+      ]
+    }
+  ],
+  "result_sha256": "0ca059f0523c740588382d7bd22105e21d49bc074934d30bd090366db128f710"
+}

@@ -1,0 +1,59 @@
+{
+  "replay_threads": 1,
+  "data_hashes": {
+    "holdout_buildings.parquet": {
+      "primary_sha256": "612a0e4ea8bab9721a8cbf45f31c007bad9f232e20fce524e25f484c7b6f99fc",
+      "replay_sha256": "612a0e4ea8bab9721a8cbf45f31c007bad9f232e20fce524e25f484c7b6f99fc"
+    },
+    "holdout_windows.parquet": {
+      "primary_sha256": "3d6f3e7c245307bc0ffa6e9c14ce4a4a1a9fad3c9901caa0d2132b86f3378bbe",
+      "replay_sha256": "3d6f3e7c245307bc0ffa6e9c14ce4a4a1a9fad3c9901caa0d2132b86f3378bbe"
+    },
+    "positive_probability_frame_buildings.parquet": {
+      "primary_sha256": "bf0249f8f66f73e960aed227108634aba7c7fac3c10b2d97ef6a965d9d25e899",
+      "replay_sha256": "bf0249f8f66f73e960aed227108634aba7c7fac3c10b2d97ef6a965d9d25e899"
+    },
+    "holdout_geometry.parquet": {
+      "primary_sha256": "f84ec80df653190c60eec3d1631a590bd5db7e15d18e9ebd1a90209d1a83e4b8",
+      "replay_sha256": "f84ec80df653190c60eec3d1631a590bd5db7e15d18e9ebd1a90209d1a83e4b8"
+    },
+    "targeted_geometry.parquet": {
+      "primary_sha256": "0779b5bc6fdd089bdb55929e4dc6cfdf0c7c00e45e59b63ee7d2c09594bc7fc5",
+      "replay_sha256": "0779b5bc6fdd089bdb55929e4dc6cfdf0c7c00e45e59b63ee7d2c09594bc7fc5"
+    },
+    "holdout_canopy.parquet": {
+      "primary_sha256": "a5842d6b98ea5e0b11ec04bfa84691929facdd31cc2bdd9bf137eac66e1c7f04",
+      "replay_sha256": "a5842d6b98ea5e0b11ec04bfa84691929facdd31cc2bdd9bf137eac66e1c7f04"
+    },
+    "holdout_canopy_transfer.parquet": {
+      "primary_sha256": "1ec596ef27f4fac7ce6cea0df8e6e7f6cd0fde281f5924a53c287ff388dd8ac3",
+      "replay_sha256": "1ec596ef27f4fac7ce6cea0df8e6e7f6cd0fde281f5924a53c287ff388dd8ac3"
+    },
+    "holdout_pitched_scenarios.parquet": {
+      "primary_sha256": "3753ab165ae02d4d6597567b87d7159ef65e5f2159af025f4f26ac7547321c16",
+      "replay_sha256": "3753ab165ae02d4d6597567b87d7159ef65e5f2159af025f4f26ac7547321c16"
+    }
+  },
+  "evidence_hash_matches": {
+    "iteration2_canopy_geometry_check.json": true,
+    "iteration2_canopy_geometry_metrics.csv": true,
+    "iteration2_canopy_sector_period.csv": true,
+    "iteration2_geometry_check.json": true,
+    "iteration2_geometry_metrics.csv": true,
+    "iteration2_geometry_sector_period.csv": true,
+    "iteration2_holdout_canopy_check.json": true,
+    "iteration2_holdout_canopy_height_interaction.csv": true,
+    "iteration2_holdout_canopy_metrics.csv": true,
+    "iteration2_holdout_canopy_robust_sunny.csv": true,
+    "iteration2_holdout_windows.csv": true,
+    "iteration2_pitched_bounds.csv": true,
+    "iteration2_pitched_check.json": true,
+    "iteration2_pitched_pair_metrics.csv": true,
+    "iteration2_pitched_sampling.csv": true,
+    "iteration2_sampling_coverage.csv": true,
+    "iteration2_sampling_design.json": true,
+    "iteration2_sampling_frame.csv": true,
+    "iteration2_targeted_geometry_metrics.csv": true,
+    "iteration2_targeted_windows.csv": true
+  }
+}

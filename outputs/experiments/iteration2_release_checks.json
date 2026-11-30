@@ -1,0 +1,122 @@
+{
+  "release_path": "outputs/iteration2/solar_buildings.parquet",
+  "release_sha256": "76f6f033a0c76a28e67743f0b0c1aab62fcf423aec494ea7cbd4158136bd42b0",
+  "source_sha256": {
+    "outputs/iteration2/city_canopy_scenarios.parquet": "c3e0c9f0c3fb5f927c5d922b78f63e46b6455966ad4af291f032de69e7e49d15",
+    "outputs/solar_buildings.parquet": "935f4b4ca9db68388f8498cabfc20271064ee27e409f3a30fa20a04e3bb23d40",
+    "outputs/iteration2/city_canopy_scenarios.json": "b1d3591e659840708dc6d3268f11dc77ae0c0de3dea578d43a88aaa886d0db34",
+    "outputs/experiments/iteration2_geometry_sector_period.csv": "5e1e5c9bd345046f5cc834774383d5f6395ea2fbcda6c583a11d1288172b689a",
+    "outputs/experiments/iteration2_canopy_sector_period.csv": "785d53cea4fe8a421e3e93882288f2dcd9b9cab5509a1dbe11ad3eafa38d5428",
+    "outputs/experiments/iteration2_complete_facet_period.csv": "0e3ff9263347660a00e9eb13205739bcdeb342e92c2774c938b306d43b6dc032",
+    "config/solar_experiments.json": "2c8d84ce02b46a8fe27265f28aef9d8e3452ddaafe164da5b6a86963a9073e0a"
+  },
+  "original_buildings": 174295,
+  "tiles": 206,
+  "crs": "EPSG:3844",
+  "monthly_and_incident_closure_absolute_error": {
+    "annual": {
+      "kwh_m2": 0.0,
+      "incident_kwh": 0.0
+    },
+    "djf": {
+      "kwh_m2": 0.0,
+      "incident_kwh": 0.0
+    },
+    "mam": {
+      "kwh_m2": 0.0,
+      "incident_kwh": 0.0
+    },
+    "jja": {
+      "kwh_m2": 0.0,
+      "incident_kwh": 0.0
+    },
+    "son": {
+      "kwh_m2": 0.0,
+      "incident_kwh": 0.0
+    }
+  },
+  "coherent_model_counts": {
+    "horizontal": 92668,
+    "seasonal_canopy": 62002,
+    "block": 19624,
+    "facet": 1
+  },
+  "annual_totals": {
+    "inventory_buildings": 174295.0,
+    "inventory_projected_area_m2": 43193567.61878431,
+    "v1_supported_buildings": 81841.0,
+    "v1_supported_projected_area_m2": 30381503.395060264,
+    "v2_supported_buildings": 86489.0,
+    "v2_supported_projected_area_m2": 31238797.23752393,
+    "retained_buildings": 81649.0,
+    "retained_projected_area_m2": 30372942.974607985,
+    "gained_buildings": 4840.0,
+    "gained_projected_area_m2": 865854.2629159424,
+    "lost_buildings": 192.0,
+    "lost_projected_area_m2": 8560.420452277058,
+    "unresolved_buildings": 87806.0,
+    "unresolved_projected_area_m2": 11954770.381260375,
+    "screened_with_seasonal_canopy_buildings": 64636.0,
+    "screened_with_seasonal_canopy_projected_area_m2": 27094759.825981766,
+    "annual_height_only_candidates_buildings": 4856.0,
+    "annual_height_only_candidates_projected_area_m2": 866360.1431392139,
+    "annual_height_only_qualified_buildings": 4840.0,
+    "annual_height_only_qualified_projected_area_m2": 865854.2629159424,
+    "v2_coherent_shaded_series_buildings": 81627.0,
+    "v2_coherent_shaded_series_projected_area_m2": 30372041.092574432,
+    "net_supported_buildings": 4648.0,
+    "net_supported_projected_area_m2": 857293.8424636652
+  },
+  "scenarios": {
+    "height_states": [
+      "central",
+      "low",
+      "high",
+      "imputed_a",
+      "imputed_b",
+      "globfp_stress"
+    ],
+    "canopy_cases": [
+      "bare",
+      "seasonal",
+      "opaque"
+    ]
+  },
+  "height_policy": "Retained the released height estimates and ranges because the masked tests supported no replacement.",
+  "canopy_vintage": [
+    "2019-02-19",
+    "2019-05-03"
+  ],
+  "assumed_monthly_opaque_fractions": [
+    0.25,
+    0.25,
+    0.4,
+    0.65,
+    0.9,
+    0.9,
+    0.9,
+    0.9,
+    0.85,
+    0.6,
+    0.35,
+    0.25
+  ],
+  "thresholds": {
+    "median_absolute_annual_kwh_m2": 3,
+    "p90_absolute_annual_kwh_m2": 12,
+    "median_absolute_season_kwh_m2": 2,
+    "p90_absolute_season_kwh_m2": 8,
+    "minimum_spearman": 0.92,
+    "minimum_sunny_top_quintile_overlap": 0.8,
+    "city_wall_time_budget_minutes": 45,
+    "city_peak_rss_budget_gib": 3.0
+  },
+  "individual_candidate_gate": "Absolute production\u2013fine difference \u226412 kWh/m\u00b2 annually or \u22648 kWh/m\u00b2 each season.",
+  "sector_gates": "Held-out sector and city census cohort must pass published median/P90 absolute and rank thresholds on matched same-plane numerical results. Canopy needs both seasonal and opaque passes.",
+  "geometry": "At least 99.5% sampled area and less than 50% higher start-cell area in required scenes. Canopy additionally requires complete native raster through both 500 m production and 850 m fine shadow range.",
+  "period_selection": "Nullable screened estimates choose eligible seasonal canopy or building-only. The separate coherent model selects a single source for every month and period, with the horizontal reference as the fallback.",
+  "facet": "The one complete mapped facet passed its separate finer-reference and height-spread checks and retains its sloping-area building-only series. No facet canopy series is available.",
+  "quintile": "Per-sector, matched eligible flat surfaces with all 18 finite and geometrically comparable scenarios; strict top floor(n/5) with ambiguous cutoff ties excluded. Null means outside the matched rank cohort.",
+  "evidence": "Numerical agreement, geometry checks and scenario sensitivity. Independent same-plane rooftop irradiance verification remains unavailable.",
+  "map_path": "outputs/figures/iteration2_sector_annual_support.png"
+}

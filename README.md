@@ -2,13 +2,22 @@
 
 This project estimates typical incident shortwave energy per square metre of roof surface in the Municipality of Bucharest. It applies the same 2005–2023 weather to a fixed November 2026 building inventory. A horizontal estimate uses projected footprint area. A reconstructed pitched surface uses its sloping area. All local data products are for screening at the resolution and completeness of the mapped geometry.
 
-## Results and local downloads
+## Citywide research, iteration 2
+
+The second release compares building shadows and tree canopy across all **174,295 buildings in six sectors**, using twelve reserved neighbourhood windows and a finer numerical run on all 206 tiles. **86,489 buildings qualify for a shaded annual estimate**, covering 31.24 km² or 72.3% of mapped roof area. That adds 4,648 buildings and 0.857 km² net. The accompanying monthly series uses one consistent model per roof. [Iteration 2 results, recommendations and reproduction commands](docs/iteration2-results.md) · [Original research plan](docs/citywide-iteration-2.md)
+
+| Iteration 2 product | Use |
+|---|---|
+| [Building estimates and scenario ranges](outputs/iteration2/solar_buildings.parquet) | Use `screened_shaded_annual_kwh_m2` for annual screening, `estimate_model` for the coherent monthly series, and `stable_sunniest_fifth_annual` for a scenario-tested sector shortlist. |
+| [Sector transitions](outputs/experiments/iteration2_release_sector_period.csv) · [Annual map](outputs/figures/iteration2_sector_annual_support.png) | Compare newly supported, lost and unresolved roofs by count and projected area. |
+| [Copernicus height matches](outputs/iteration2/height_bbh_city_matches.parquet) · [Source notes](docs/iteration2-sources.md) | Join by `building_id` for cell counts, median heights and within-roof variation. |
+| [Release checks](outputs/experiments/iteration2_release_checks.json) · [Canopy rank comparisons](outputs/experiments/iteration2_release_rank_opportunity.csv) | Check inputs, sector denominators, period sums and rank eligibility. |
+
+## First release and local downloads
 
 Every one of the **174,295 mapped buildings** has annual, seasonal and monthly values. The citywide unshaded horizontal reference is **1,431.0 kWh/m² per year**. Building shadows were calculated on all **206 tiles**, including exterior obstructions. The release selects shaded blocks for **81,840 buildings** and a whole-roof facet estimate for **one building**. Together they cover **70.3% of projected area**. The other **92,454 buildings** carry the common unshaded baseline, an explicit fallback reason and diagnostic shadow estimates. Treating those fallback values as evidence of sunny roofs would distort a ranking.
 
 Winter shading had the greatest relative effect in Lipscani. The median winter loss was **11.3%**, compared with **3.1%** in Drumul Taberei and **8.8%** in Primăverii. Assumed heights, canopy and roof geometry could each alter rankings materially. On the separate Tei holdout, a finer angular and distance calculation changed the annual estimate by less than 4.15 kWh/m² for 90% of the roofs. [Full research report](docs/research-report.md) · [Pilot and holdout evidence](outputs/experiments/)
-
-The second iteration proposes testing better building heights and seasonal tree shadows across all six sectors. It includes a citywide check of which footprints enclose a pixel in the Copernicus building-height grid. [Citywide research plan and sector results](docs/citywide-iteration-2.md)
 
 | Local product | Contents |
 |---|---|
@@ -34,7 +43,7 @@ In the building layer, `irradiation_annual_kwh_m2` and its `djf`, `mam`, `jja` a
 
 ## Reproduction environment
 
-Run commands from the repository root. The reference run uses CPython 3.12 on macOS arm64. The project requires a C compiler only if a wheel for a scientific dependency is unavailable on the target platform. Public input downloads require network access. No account or API key is required for the production inputs.
+Run commands from the repository root. The reference run uses CPython 3.12 on macOS arm64. The project requires a C compiler only if a wheel for a scientific dependency is unavailable on the target platform. The original production inputs are available by anonymous public download. Iteration 2 also checks Copernicus Urban Atlas heights, available through a free Copernicus Data Space sign-in.
 
 ```sh
 uv venv --python 3.12 .venv

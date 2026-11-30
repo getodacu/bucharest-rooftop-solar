@@ -1,0 +1,191 @@
+{
+  "retrieved_utc_date": "2026-11-30",
+  "purpose": "Iteration 2 source review for building-height sensitivity and local roof-inventory imagery QA",
+  "sources": [
+    {
+      "id": "clms_ua_bbh_2021_bucharest",
+      "name": "Copernicus Land Monitoring Service Urban Atlas Building Block Height 2021",
+      "status": "acquired_and_used_for_height_sensitivity",
+      "role": ["independent gridded height comparator", "iteration 2 height sensitivity"],
+      "dataset_doi": "10.2909/c5215520-98e9-4035-be56-d28156cd4dcd",
+      "product_page": "https://land.copernicus.eu/en/products/urban-atlas/building-height-2021",
+      "official_item": "https://stac.dataspace.copernicus.eu/v1/collections/clms_ua_building-height_europe_10m_3yearly_v1/items/CLMS_UA_BBH_S2021_R10m_RO001L1_BUCURESTI_03035_V02_R03_20260226",
+      "product_user_manual": "https://land.copernicus.eu/en/technical-library/product-user-manual-building-block-height-2021",
+      "validation_report": "https://land.copernicus.eu/en/technical-library/validation-report-building-block-height-2021",
+      "data_policy": "https://land.copernicus.eu/en/data-policy",
+      "reference_year": 2021,
+      "source_acquisition_interval": ["2020-04-06", "2023-03-26"],
+      "technical_summary": {
+        "spatial_resolution_m": 10,
+        "crs": "EPSG:3035",
+        "encoding": "UInt16",
+        "quantity": "building-block height above local ground",
+        "minimum_represented_height_m": 3,
+        "nodata": 65535,
+        "building_identifiers": false
+      },
+      "access": {
+        "route": "Copernicus Data Space Ecosystem download path; registration/sign-in is required for this download route",
+        "anonymous_odata_result": "HTTP 401",
+        "direct_s3_http_result": "HTTP 403; item asset is marked as requiring an S3 auth reference",
+        "acquisition_note": "The project owner retrieved the official product through the authenticated Copernicus route. No credentials are stored in this repository."
+      },
+      "reuse": {
+        "commercial_reuse": true,
+        "terms": "Copernicus Land Monitoring Service full, open and free data policy; acknowledge the source, state adaptations or modifications, and do not imply EU endorsement.",
+        "license_url": "https://land.copernicus.eu/en/data-policy",
+        "attribution": "European Union, Copernicus Land Monitoring Service information; Urban Atlas Building Block Height 2021, Bucharest item. Accessed 2026-11-30. The locally extracted/projected raster values are a modified subset; the resulting product is not an EU endorsement."
+      },
+      "local_files": [
+        {
+          "path": "data/raw/iteration2/CLMS_UA_BBH_S2021_R10m_RO001L1_BUCURESTI_03035_V02_R03_20260226.tif",
+          "size_bytes": 1693340,
+          "sha256": "33ccc0014f2a0a42a33ae1c3a7360d15294f4dac7e77a901de78703a588c524f"
+        },
+        {
+          "path": "data/raw/iteration2/CLMS_UA_BBH_S2021_R10m_RO001L1_BUCURESTI_03035_V02_R03_20260226.xml",
+          "size_bytes": 38635,
+          "sha256": "a6e9a7bc892d5b04722a293d1a034428595ac6935972b4492b309d21f3b52596"
+        },
+        {
+          "path": "data/raw/iteration2/CLMS_UA_BBH_S2021_R10m_RO001L1_BUCURESTI_03035_V02_R03_20260226.zip",
+          "size_bytes": 1768660,
+          "sha256": "330741d50f0338bb62cec951595f192b1ef1f5631c13de54e8e1dae94ff1b6ac"
+        }
+      ],
+      "validation_caveats": [
+        "The 2021 reference-year layer has source acquisitions spanning nearly three years and contains no building identifiers; a 10 m cell may represent multiple roofs or non-roof context.",
+        "The product manual's approximately 1 m RMSE describes production verification, not independent Bucharest accuracy.",
+        "The official report is a non-probabilistic comparison and partly non-independent because some reference building sources also occur in production. Its 90.3% agreement within ±3 m is an EU27 plus Switzerland aggregate, dominated by buildings below 7 m; agreement generally declines for taller buildings.",
+        "The report does not explicitly exclude Romania or Bucharest, but no Romania- or Bucharest-specific independent score was found."
+      ]
+    },
+    {
+      "id": "oam_raul_doamnei_lidl_2025",
+      "name": "Raul Doamnei-LIDL high-resolution orthomosaic (OpenAerialMap / Open Imagery Network)",
+      "status": "acquired_and_used_for_bounded_imagery_audit",
+      "role": ["independent local visual roof reference", "paired review of mapped building outlines"],
+      "item_id": "6807cd10cd738b2388b11a7e",
+      "storage_prefix": "6807c9a5cd738b2388b1156e",
+      "item_title": "Raul Doamnei-LIDL",
+      "item_contributor_as_listed": "Alex",
+      "download_url": "https://oin-hotosm-temp.s3.us-east-1.amazonaws.com/6807c9a5cd738b2388b1156e/0/6807c9a5cd738b2388b1156f.tif",
+      "oam_about": "https://openaerialmap.org/about/",
+      "oam_terms": "https://openaerialmap.org/legal/",
+      "acquisition_date": ["2025-04-21", "2025-04-22"],
+      "technical_summary": {
+        "sensor": "DJI RGB orthomosaic",
+        "ground_sample_distance_m": 0.01904,
+        "dimensions_pixels": [83847, 17083],
+        "bands": 3,
+        "dtype": "UInt8",
+        "crs": "EPSG:32635",
+        "format": "Cloud Optimized GeoTIFF",
+        "overview_factors": [2, 4, 8, 16, 32, 64, 128, 256],
+        "nodata_value": null,
+        "mask": "shared dataset mask"
+      },
+      "access": {
+        "route": "Direct public GeoTIFF object URL from OpenAerialMap/Open Imagery Network",
+        "local_path": "data/raw/iteration2/raul_doamnei_2025.tif",
+        "size_bytes": 103322638,
+        "sha256": "d440301a3a0d0b919512a0fc7688f50d4f5d0562c22ba1a94ae35b5ff0e7a3a7"
+      },
+      "reuse": {
+        "commercial_reuse": true,
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "attribution": "Alex and Open Imagery Network contributors, Raul Doamnei-LIDL imagery, acquired 2025-04-21/22, accessed 2026-11-30, CC BY 4.0."
+      },
+      "audit": {
+        "candidate_grid": "100 x 80 m cells on the orthomosaic pixel grid; mask-positive fraction at least 0.8",
+        "random_seed": 20261130,
+        "eligible_cell_count": 11,
+        "selected_cell_count": 6,
+        "selected_nominal_area_m2": 48000,
+        "selected_native_mask_positive_area_m2": 42963.31,
+        "selected_cells": [
+          {"cell": 1, "grid_row": 1, "grid_col": 9, "window_pixels_col_row_width_height": [47268, 4202, 5252, 4202], "bounds_epsg32635_minx_miny_maxx_maxy": [421825.20772000006, 4918087.7165, 421925.20580000005, 4918167.722580001], "valid_mask_fraction": 0.9635},
+          {"cell": 2, "grid_row": 3, "grid_col": 0, "window_pixels_col_row_width_height": [0, 12606, 5252, 4202], "bounds_epsg32635_minx_miny_maxx_maxy": [420925.22500000003, 4917927.704340001, 421025.22308, 4918007.71042], "valid_mask_fraction": 0.855875},
+          {"cell": 3, "grid_row": 0, "grid_col": 14, "window_pixels_col_row_width_height": [73528, 0, 5252, 4202], "bounds_epsg32635_minx_miny_maxx_maxy": [422325.19812, 4918167.722580001, 422425.19620000006, 4918247.7286600005], "valid_mask_fraction": 0.94025},
+          {"cell": 4, "grid_row": 1, "grid_col": 12, "window_pixels_col_row_width_height": [63024, 4202, 5252, 4202], "bounds_epsg32635_minx_miny_maxx_maxy": [422125.20196000003, 4918087.7165, 422225.20004, 4918167.722580001], "valid_mask_fraction": 0.831},
+          {"cell": 5, "grid_row": 3, "grid_col": 1, "window_pixels_col_row_width_height": [5252, 12606, 5252, 4202], "bounds_epsg32635_minx_miny_maxx_maxy": [421025.22308, 4917927.704340001, 421125.22116, 4918007.71042], "valid_mask_fraction": 0.823875},
+          {"cell": 6, "grid_row": 2, "grid_col": 4, "window_pixels_col_row_width_height": [21008, 8404, 5252, 4202], "bounds_epsg32635_minx_miny_maxx_maxy": [421325.21732000005, 4918007.71042, 421425.21540000004, 4918087.7165], "valid_mask_fraction": 0.953}
+        ],
+        "selected_image_only_clear_roof_groups": 52,
+        "selected_image_only_ambiguous_roof_candidates": 20,
+        "supplementary_all_11_clear_roof_groups": 76,
+        "supplementary_all_11_ambiguous_roof_candidates": 34,
+        "inventory_overlay_after_image_only_lock": {
+          "adopted_outlines_with_representative_point_inside_selected_cells": 49,
+          "adopted_outlines_intersecting_selected_cells": 66,
+          "summed_intersection_area_m2": 7301.6,
+          "paired_anchor_review": {
+            "cell": 4,
+            "visible_roof_center_anchors": 7,
+            "anchors_inside_distinct_canonical_outlines": 6,
+            "remaining_anchor_distance_to_nearest_outline_m": 4.37,
+            "full_outlines_landing_on_nonroof_ground_in_photo": 2,
+            "outline_examples": [
+              {"building_id": "overture:9f6fa4ab-b93a-4cfe-9885-157b8fd4253b", "approximate_cell_offset_east_south_m": [25, 17], "roof_area_m2": 217.1},
+              {"building_id": "overture:f8d6bd68-fd69-42f4-b637-c8b37e96963f", "approximate_cell_offset_east_south_m": [42, 16], "roof_area_m2": 78.2}
+            ]
+          }
+        },
+        "limits": "Single small neighborhood footprint; imagery footprint does not overlap the project's 12 selected 600 m holdout windows. Manual roof groups and mapped outline counts have different units; this is a descriptive bounded check, not a citywide precision/recall estimate or digitized roof-area validation. Image acquisition is 2025, while the adopted inventory is from November 2026, so change and georegistration can explain discrepancies."
+      }
+    },
+    {
+      "id": "pangaea_bsrn_magurele",
+      "name": "Basic measurements of radiation at station Magurele (BSRN)",
+      "status": "screened_not_adopted",
+      "role": ["candidate independent ground radiation reference"],
+      "doi": "10.1594/PANGAEA.946380",
+      "record_url": "https://doi.pangaea.de/10.1594/PANGAEA.946380",
+      "license": "Baseline Surface Radiation Network License 1.0 (BSRN-1.0)",
+      "license_url": "https://bsrn.awi.de/data/conditions-of-data-release/",
+      "coverage": {
+        "coordinates": [44.3439, 26.012341],
+        "period": ["2021-05-01", "2025-12-31"],
+        "measurement_height_above_ground_m": 2,
+        "setting": "flat rural cultivated site at Magurele"
+      },
+      "reason_not_adopted": "The BSRN license forbids direct commercial use/sale and restricts redistribution. The site is a ground station, not rooftop or tilted-plane measurement geometry."
+    },
+    {
+      "id": "cnc_bucharest_2023_true_ortho",
+      "name": "Romanian National Center of Cartography Bucharest photogrammetric products",
+      "status": "unadopted_lead_no_reusable_sample_verified",
+      "role": ["candidate high-resolution orthophoto, DSM and 3D building mesh"],
+      "official_project_page": "https://www.cartografie.ro/index.php/ro/termeni-si-conditii/item/216-realizarea-de-true-ortofotoplanuri-pentru-320-de-unitati-administrativ-teritoriale-din-mediul-urban",
+      "reported_acquisition_period": "Bucharest aerial images acquired in spring 2023",
+      "reported_outputs": ["true orthophoto", "digital surface model", "Bucharest 3D mesh", "dense image matching point cloud"],
+      "reported_crs": "EPSG:3844",
+      "reuse": {
+        "commercial_reuse": "not verified",
+        "license": "no product-level open reuse license or self-service sample located"
+      },
+      "reason_not_adopted": "The official project materials document production specifications but do not provide a verified open download route and reusable product terms; no files were acquired."
+    },
+    {
+      "id": "eea_urban_atlas_height_2012_service",
+      "name": "EEA Urban Atlas Building Heights 2012 ImageServer",
+      "status": "unadopted_lead_no_pixels_acquired",
+      "role": ["historical height surface candidate"],
+      "service_url": "https://image.discomap.eea.europa.eu/arcgis/rest/services/UrbanAtlas/UA_BuildingHeights_2012_10m/ImageServer",
+      "catalogue_record": "https://sdi.eea.europa.eu/catalogue/copernicus/api/records/42690e05-edf4-43fc-8020-33e130f62023?language=all",
+      "reported_properties": {
+        "spatial_resolution_m": 10,
+        "pixel_type": "U16",
+        "crs": "EPSG:3035",
+        "public_rest_operations": ["Export Image", "Identify"],
+        "allow_copy": true
+      },
+      "reuse": {
+        "commercial_reuse": "not established from service metadata alone",
+        "license": "no separate license verified in the service metadata reviewed"
+      },
+      "reason_not_adopted": "Direct extraction timed out and no pixels were acquired. The product is a 2012 model-vintage height layer and is not a current independent check of the 2021 BBH or 2026 inventory."
+    }
+  ]
+}

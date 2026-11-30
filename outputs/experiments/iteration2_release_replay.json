@@ -1,0 +1,37 @@
+{
+  "mode": "clean release assembly in an isolated temporary output tree with the original pinned scenario and validation inputs",
+  "byte_identical": {
+    "outputs/experiments/iteration2_release_census_numeric_gates.csv": {
+      "matched": true,
+      "sha256": "1706c9878437f8d39e951723829c76239c48dce3da7ba70cb29359f8de04896d"
+    },
+    "outputs/experiments/iteration2_release_checks.json": {
+      "matched": true,
+      "sha256": "9f93388caf5f5862444594eea7666ccdc2e6b8ec497015b3680b7080eeec7c82"
+    },
+    "outputs/experiments/iteration2_release_period_screen_status.csv": {
+      "matched": true,
+      "sha256": "a986bfed40a751bc4a3fd14bde33941acebef0fa4fcebb0c83b297f364328a7b"
+    },
+    "outputs/experiments/iteration2_release_rank_opportunity.csv": {
+      "matched": true,
+      "sha256": "3168335294946b9bcc8a9e2305c24249344b37fed547d5a5b18a8df79feb5473"
+    },
+    "outputs/experiments/iteration2_release_sector_period.csv": {
+      "matched": true,
+      "sha256": "783195a924b593c360f14826f86b14208abdcae192869b61b933cae5f0a3cdf6"
+    },
+    "outputs/experiments/iteration2_release_sector_period_by_class.csv": {
+      "matched": true,
+      "sha256": "b77d5b34c99b0fa428f9527d5570a30cdea0963f5f694b4507a0811933ddd750"
+    },
+    "outputs/figures/iteration2_sector_annual_support.png": {
+      "matched": true,
+      "sha256": "df9933578b5218cdf27e9795a313fc84ada756c378a5cde4f7f83d3eabe92061"
+    },
+    "outputs/iteration2/solar_buildings.parquet": {
+      "matched": true,
+      "sha256": "76f6f033a0c76a28e67743f0b0c1aab62fcf423aec494ea7cbd4158136bd42b0"
+    }
+  }
+}

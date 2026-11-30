@@ -1,0 +1,185 @@
+{
+  "shared_inputs_sha256": "b3a095bd699e4691a53d798a94cac4a040e5bbfa5df37dff0fce6d009c121add",
+  "numerical_recipe_sha256": "757984417e05669217c70092c6f45891842f1619249719917fba8192e29de304",
+  "initial_full_driver_sha256": "a5e2cadefe006827b5833f94e4067b5541c79c44b51d555514a8bf20146a5e8f",
+  "tile_count": 206,
+  "phases": {
+    "reference": {
+      "phase": "reference",
+      "buildings": 174295,
+      "tiles": 206,
+      "signature_sha256": "54db40c2811342de488508833b6afa4084b08dfcf251b30be73ade6bc0293378",
+      "production": {
+        "cell_m": 1.5,
+        "spacing_m": 4,
+        "azimuth_bins": 36,
+        "buffer_m": 500,
+        "elevation_step_deg": 0.25,
+        "albedo": 0.2,
+        "height_scenario": "central"
+      },
+      "reference": {
+        "cell_m": 1.5,
+        "spacing_m": 4,
+        "azimuth_bins": 120,
+        "buffer_m": 850,
+        "elevation_step_deg": 0.25,
+        "albedo": 0.2,
+        "height_scenario": "central"
+      },
+      "canopy_imagery_dates": [],
+      "seasonal_assumed_opaque_fractions": [
+        0.25,
+        0.25,
+        0.4,
+        0.65,
+        0.9,
+        0.9,
+        0.9,
+        0.9,
+        0.85,
+        0.6,
+        0.35,
+        0.25
+      ],
+      "result_sha256": "f53d380baba6e686e57becf2e09a0e1129224ca4d6e47bf6fa03f21e894872ec",
+      "shared_inputs_sha256": "b3a095bd699e4691a53d798a94cac4a040e5bbfa5df37dff0fce6d009c121add",
+      "numerical_recipe_sha256": "757984417e05669217c70092c6f45891842f1619249719917fba8192e29de304"
+    },
+    "canopy": {
+      "phase": "canopy",
+      "buildings": 174295,
+      "tiles": 206,
+      "signature_sha256": "ac331902c0e21278c02786de0efea129e15ee9b4ecf4915378efed5c6544c4af",
+      "production": {
+        "cell_m": 1.5,
+        "spacing_m": 4,
+        "azimuth_bins": 36,
+        "buffer_m": 500,
+        "elevation_step_deg": 0.25,
+        "albedo": 0.2,
+        "height_scenario": "central"
+      },
+      "reference": {
+        "cell_m": 1.5,
+        "spacing_m": 4,
+        "azimuth_bins": 120,
+        "buffer_m": 850,
+        "elevation_step_deg": 0.25,
+        "albedo": 0.2,
+        "height_scenario": "central"
+      },
+      "canopy_imagery_dates": [
+        "2019-02-19",
+        "2019-05-03"
+      ],
+      "seasonal_assumed_opaque_fractions": [
+        0.25,
+        0.25,
+        0.4,
+        0.65,
+        0.9,
+        0.9,
+        0.9,
+        0.9,
+        0.85,
+        0.6,
+        0.35,
+        0.25
+      ],
+      "result_sha256": "18cfc07f796bb9536d3cc61ed54b03c38252a4e27adbbce7188e4c204e8557dd",
+      "shared_inputs_sha256": "b3a095bd699e4691a53d798a94cac4a040e5bbfa5df37dff0fce6d009c121add",
+      "numerical_recipe_sha256": "757984417e05669217c70092c6f45891842f1619249719917fba8192e29de304"
+    },
+    "stress": {
+      "phase": "stress",
+      "buildings": 174295,
+      "tiles": 206,
+      "signature_sha256": "a5b507a5ea356cee6927c50e0344438c0264f62a9d6d4a8f2ee3c056bf1ca80f",
+      "production": {
+        "cell_m": 1.5,
+        "spacing_m": 4,
+        "azimuth_bins": 36,
+        "buffer_m": 500,
+        "elevation_step_deg": 0.25,
+        "albedo": 0.2,
+        "height_scenario": "central"
+      },
+      "reference": {
+        "cell_m": 1.5,
+        "spacing_m": 4,
+        "azimuth_bins": 120,
+        "buffer_m": 850,
+        "elevation_step_deg": 0.25,
+        "albedo": 0.2,
+        "height_scenario": "central"
+      },
+      "canopy_imagery_dates": [
+        "2019-02-19",
+        "2019-05-03"
+      ],
+      "seasonal_assumed_opaque_fractions": [
+        0.25,
+        0.25,
+        0.4,
+        0.65,
+        0.9,
+        0.9,
+        0.9,
+        0.9,
+        0.85,
+        0.6,
+        0.35,
+        0.25
+      ],
+      "result_sha256": "6d5387ff480bb8cd99712261f7992766d3d2bdb86bf3d62268ac9bb871b902ab",
+      "shared_inputs_sha256": "b3a095bd699e4691a53d798a94cac4a040e5bbfa5df37dff0fce6d009c121add",
+      "numerical_recipe_sha256": "757984417e05669217c70092c6f45891842f1619249719917fba8192e29de304"
+    },
+    "reference-canopy": {
+      "phase": "reference-canopy",
+      "buildings": 174295,
+      "tiles": 206,
+      "signature_sha256": "6f9789ed80ab7c9759fe3d8cdc23d73b80ac67f1b79a75711453a03e03b810a4",
+      "production": {
+        "cell_m": 1.5,
+        "spacing_m": 4,
+        "azimuth_bins": 36,
+        "buffer_m": 500,
+        "elevation_step_deg": 0.25,
+        "albedo": 0.2,
+        "height_scenario": "central"
+      },
+      "reference": {
+        "cell_m": 1.5,
+        "spacing_m": 4,
+        "azimuth_bins": 120,
+        "buffer_m": 850,
+        "elevation_step_deg": 0.25,
+        "albedo": 0.2,
+        "height_scenario": "central"
+      },
+      "canopy_imagery_dates": [
+        "2019-02-19",
+        "2019-05-03"
+      ],
+      "seasonal_assumed_opaque_fractions": [
+        0.25,
+        0.25,
+        0.4,
+        0.65,
+        0.9,
+        0.9,
+        0.9,
+        0.9,
+        0.85,
+        0.6,
+        0.35,
+        0.25
+      ],
+      "result_sha256": "2b0ba66e3a698c8d47933f2bba6aa93c1a7aa10357597608d9cad9f1811c7036",
+      "shared_inputs_sha256": "b3a095bd699e4691a53d798a94cac4a040e5bbfa5df37dff0fce6d009c121add",
+      "numerical_recipe_sha256": "757984417e05669217c70092c6f45891842f1619249719917fba8192e29de304"
+    }
+  }
+}

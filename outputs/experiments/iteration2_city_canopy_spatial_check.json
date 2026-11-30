@@ -1,0 +1,10 @@
+{
+  "seam_roofs": 12,
+  "seam_selection": "Up to two roofs per sector near tile edges and with strong canopy attenuation.",
+  "seam_maximum_absolute_shift_kwh_m2": 0.0,
+  "seam_roofs_affected_by_beyond_tile_canopy": 9,
+  "maximum_annual_delta_omitting_beyond_tile_canopy_kwh_m2": 623.4609197811589,
+  "external_constituent": "Matched canopy scenes with and without mapped obstructions beyond the municipality.",
+  "external_caster_roofs": 16,
+  "maximum_annual_delta_omitting_exterior_buildings_kwh_m2": 203.99163485817235
+}

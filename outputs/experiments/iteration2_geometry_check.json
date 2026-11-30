@@ -1,0 +1,34 @@
+{
+  "comparison": "production minus finer reference for the same building-only scene and weather",
+  "window_support": "Sector and building-group gates require at least 30 pairs from two windows.",
+  "spatial_uncertainty": "Omit each window for sectors and each connected halo cluster for pooled groups.",
+  "rank_metrics": "Unweighted matched cohort using the original Spearman and ID-tiebroken sunny quintile.",
+  "weight_scope": "Weighted paired deltas are H\u00e1jek estimates for the positive-probability frame only.",
+  "geometry_quality": "Both surfaces resolve at least 99.5% of area and have less than 50% above-start-cell area.",
+  "production": {
+    "cell_m": 1.5,
+    "spacing_m": 4,
+    "azimuth_bins": 36,
+    "buffer_m": 500,
+    "elevation_step_deg": 0.25,
+    "albedo": 0.2,
+    "height_scenario": "central"
+  },
+  "finer_reference": {
+    "cell_m": 1.5,
+    "spacing_m": 4,
+    "azimuth_bins": 120,
+    "buffer_m": 850,
+    "elevation_step_deg": 0.25,
+    "albedo": 0.2,
+    "height_scenario": "central"
+  },
+  "sample_receipt": {
+    "holdout_windows.parquet": "3d6f3e7c245307bc0ffa6e9c14ce4a4a1a9fad3c9901caa0d2132b86f3378bbe",
+    "holdout_buildings.parquet": "612a0e4ea8bab9721a8cbf45f31c007bad9f232e20fce524e25f484c7b6f99fc"
+  },
+  "roofs": 3259,
+  "paired_roofs": 3259,
+  "paired_area_m2": 686331.7333322371,
+  "result_sha256": "f84ec80df653190c60eec3d1631a590bd5db7e15d18e9ebd1a90209d1a83e4b8"
+}

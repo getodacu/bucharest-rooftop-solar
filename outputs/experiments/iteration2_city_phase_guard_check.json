@@ -1,0 +1,29 @@
+{
+  "tile": "486_268",
+  "roofs": 4118,
+  "regenerated_current_signed_recipe": {
+    "canopy": {
+      "sha256": "08e055692f557aead12bc442d157bc5760f3571738a4c6ba6d5c58783b0e6d44",
+      "same_as_original": true,
+      "hashed_cache_resumed": true
+    },
+    "reference-canopy": {
+      "sha256": "1c98178235d3e656301da8587a98d6ef44ac91afbd387cf93651025473e24399",
+      "same_as_original": true,
+      "hashed_cache_resumed": true
+    },
+    "reference": {
+      "sha256": "efb97ae557faa2144809a72bc1590d66532dadaa7451784651f9c482daeeb29b",
+      "same_as_original": true,
+      "hashed_cache_resumed": true
+    },
+    "stress": {
+      "sha256": "db4fd2deb1c25a1ad75549728a57dc090d159c168c24aeaf2c289cb4bb4ce1cd",
+      "same_as_original": true,
+      "hashed_cache_resumed": true
+    }
+  },
+  "assembler_rejected_bad_reference_result_hash": true,
+  "reference_canopy_recomputed_from_inputs_on_bad_reference_hash": true,
+  "verifier_rejected_incompatible_shared_inputs": true
+}

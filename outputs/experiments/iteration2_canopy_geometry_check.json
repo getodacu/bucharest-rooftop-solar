@@ -1,0 +1,30 @@
+{
+  "comparison": "Production minus finer reference with full native canopy support in both cast radii.",
+  "matching": "Same weather, fixed inventory and central building heights. Seasonal blends corresponding months.",
+  "eligible": "99.5% geometric area, less than 50% above-start-cell area in both scenes and leaf cases.",
+  "production": {
+    "cell_m": 1.5,
+    "spacing_m": 4,
+    "azimuth_bins": 36,
+    "buffer_m": 500,
+    "elevation_step_deg": 0.25,
+    "albedo": 0.2,
+    "height_scenario": "central"
+  },
+  "finer_reference": {
+    "cell_m": 1.5,
+    "spacing_m": 4,
+    "azimuth_bins": 120,
+    "buffer_m": 850,
+    "elevation_step_deg": 0.25,
+    "albedo": 0.2,
+    "height_scenario": "central"
+  },
+  "sample_receipt": {
+    "holdout_windows.parquet": "3d6f3e7c245307bc0ffa6e9c14ce4a4a1a9fad3c9901caa0d2132b86f3378bbe",
+    "holdout_buildings.parquet": "612a0e4ea8bab9721a8cbf45f31c007bad9f232e20fce524e25f484c7b6f99fc"
+  },
+  "paired_roofs": 3230,
+  "paired_projected_area_m2": 630716.899446294,
+  "result_sha256": "1ec596ef27f4fac7ce6cea0df8e6e7f6cd0fde281f5924a53c287ff388dd8ac3"
+}

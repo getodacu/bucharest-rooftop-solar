@@ -1,0 +1,103 @@
+{
+  "reported_height_evidence": "Pinned November 2026 mapped tags; survey date and method generally unknown.",
+  "floor_evidence": "Published story converter with masked height tags. OSM floor tags may share the reference mapper.",
+  "globfp_evidence": "Model-derived 2020 height. Footprint and vintage agreements are not surveyed reference heights.",
+  "prior": "Existing class and area prior; masked current follows released floor-before-GloBFP precedence.",
+  "holdout_buffer_m": 850,
+  "extra_grid_margin_m": 5,
+  "excluded_scene_building_ids": 72564,
+  "excluded_scene_and_alias_building_ids": 72564,
+  "fit_label_count": 3050,
+  "fit_labels_by_sector": {
+    "1": 284,
+    "2": 1232,
+    "3": 161,
+    "4": 378,
+    "5": 149,
+    "6": 846
+  },
+  "fit": "Median and 5th\u201395th percentiles of the nearest 24 same-size and same-density labels within 3 km.",
+  "intended_local_interval_coverage": 0.9,
+  "screen": "Lower paired MAE, at least 30 matched controls and at least five each in two windows; improvement in each adequately sampled window; at least 90% observed coverage and a narrower mean range.",
+  "bbh": {
+    "path": "data/raw/iteration2/CLMS_UA_BBH_S2021_R10m_RO001L1_BUCURESTI_03035_V02_R03_20260226.tif",
+    "sha256": "33ccc0014f2a0a42a33ae1c3a7360d15294f4dac7e77a901de78703a588c524f",
+    "nodata": 65535.0,
+    "scale": 1.0,
+    "offset": 0.0,
+    "tags": {
+      "AREA_OR_POINT": "Area"
+    },
+    "grid_invalid_cells": 3660050,
+    "grid_valid_cells": 929554,
+    "metadata_acquisition_start": [
+      "2020-04-06"
+    ],
+    "metadata_acquisition_end": [
+      "2023-03-26"
+    ],
+    "design_vintage": "2021 product reference year",
+    "vintage_uncertainty": "Regional acquisition span; pixel date and change status of 2026 outlines are unknown.",
+    "height_semantics": "Satellite DSM minus derived terrain, clipped to Urban Atlas building blocks.",
+    "validity_filter_m": [
+      3,
+      220
+    ],
+    "whole_cell_courtyards_retained": true,
+    "single_cell_span_not_reported": true,
+    "clms_attribution": "Generated using European Union's Copernicus Land Monitoring Service information, with funding by the European Union.",
+    "validation_report": "https://land.copernicus.eu/en/technical-library/validation-report-building-block-height-2021/@@download/file",
+    "validation_scope": "CLMS reports insufficient verification data for the Black Sea biogeographical region. Source lineages in the European verification partly overlap production inputs.",
+    "matches_sha256": "301fe8043c587428cfac64e086a1d5f233de8c9d81720ba1ae719c2f79aa2bdd",
+    "inventory_sha256": "a359a1fac2f2daaadc4dfc7f31c11ede94ebff1be5a1b51465ccd1b14d6f6f4b",
+    "range_target_coverage": 0.9,
+    "range_fit": "5th\u201395th percentile of signed withheld-free training residuals per roof size and overlap rule. At least 24 controls and a \u00b10.5 m floor.",
+    "range_fits": [
+      {
+        "method": "bbh_full",
+        "roof_size_m2": "250\u2013599",
+        "calibration_labels": 89,
+        "offset_low_m": -4.6,
+        "offset_high_m": 22.499999999999986
+      },
+      {
+        "method": "bbh_full",
+        "roof_size_m2": "600+",
+        "calibration_labels": 596,
+        "offset_low_m": -6.0,
+        "offset_high_m": 33.0
+      },
+      {
+        "method": "bbh_80",
+        "roof_size_m2": "100\u2013249",
+        "calibration_labels": 126,
+        "offset_low_m": -4.375,
+        "offset_high_m": 8.0
+      },
+      {
+        "method": "bbh_80",
+        "roof_size_m2": "250\u2013599",
+        "calibration_labels": 370,
+        "offset_low_m": -4.5,
+        "offset_high_m": 19.100000000000023
+      },
+      {
+        "method": "bbh_80",
+        "roof_size_m2": "600+",
+        "calibration_labels": 763,
+        "offset_low_m": -6.0,
+        "offset_high_m": 32.89999999999998
+      }
+    ]
+  },
+  "development_label_count": 22,
+  "holdout_label_count": 1091,
+  "holdout_explicit_osm_reference_count": 1091,
+  "holdout_pairs_both_explicit_height_columns": 1091,
+  "result_sha256": "e1da969de223d866f507f1d78b9b761491cee7c079fb033e386a633612bc9393",
+  "comparison_table_sha256": "0f80eb0b3619c1b37cb9f819245f93caf9cd7268b0524781b86cf396374adc15",
+  "spatial_selection_sha256": {
+    "holdout_buildings.parquet": "612a0e4ea8bab9721a8cbf45f31c007bad9f232e20fce524e25f484c7b6f99fc",
+    "holdout_windows.parquet": "3d6f3e7c245307bc0ffa6e9c14ce4a4a1a9fad3c9901caa0d2132b86f3378bbe"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "shared_inputs_sha256": "b3a095bd699e4691a53d798a94cac4a040e5bbfa5df37dff0fce6d009c121add",
+  "numerical_recipe_sha256": "757984417e05669217c70092c6f45891842f1619249719917fba8192e29de304",
+  "building_count": 174295,
+  "tiles": 206,
+  "phase_result_sha256": {
+    "reference": "f53d380baba6e686e57becf2e09a0e1129224ca4d6e47bf6fa03f21e894872ec",
+    "canopy": "18cfc07f796bb9536d3cc61ed54b03c38252a4e27adbbce7188e4c204e8557dd",
+    "stress": "6d5387ff480bb8cd99712261f7992766d3d2bdb86bf3d62268ac9bb871b902ab",
+    "reference-canopy": "2b0ba66e3a698c8d47933f2bba6aa93c1a7aa10357597608d9cad9f1811c7036"
+  },
+  "phase_signed_computation_sha256": {
+    "reference": "54db40c2811342de488508833b6afa4084b08dfcf251b30be73ade6bc0293378",
+    "canopy": "ac331902c0e21278c02786de0efea129e15ee9b4ecf4915378efed5c6544c4af",
+    "stress": "a5b507a5ea356cee6927c50e0344438c0264f62a9d6d4a8f2ee3c056bf1ca80f",
+    "reference-canopy": "6f9789ed80ab7c9759fe3d8cdc23d73b80ac67f1b79a75711453a03e03b810a4"
+  },
+  "shared_reference_bare_fields_reconciled": true,
+  "result_sha256": "c3e0c9f0c3fb5f927c5d922b78f63e46b6455966ad4af291f032de69e7e49d15",
+  "maximum_closure_kwh_m2": 9.094947017729282e-13,
+  "leaf_scenario_order_checked": true,
+  "canopy_masks_checked": true,
+  "canonical_keys_checked": true
+}

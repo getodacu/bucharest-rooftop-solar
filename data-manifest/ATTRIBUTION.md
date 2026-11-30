@@ -1,6 +1,6 @@
 # Data attribution and redistribution notice
 
-Keep this notice with any redistributed building, roof-facet, canopy, weather, or terrain data from this project. The files combine independent upstream sources; retain each source's credit and license link. The local inventory GeoParquets include OpenStreetMap and Overture footprint data and are distributed under ODbL 1.0. The optional GloBFP height values and canopy raster also carry separate CC BY 4.0 attribution. See the [machine-readable source records](../data-manifest/ancillary.json), [inventory manifest](../data-manifest/inventory.json), and [weather manifest](../data-manifest/weather.json) for versions, source URLs, and checksums.
+Keep this notice with any redistributed building, roof-facet, imagery, height, canopy, weather, or terrain data from this project. The files combine independent upstream sources; retain each source's credit and license link. The local inventory GeoParquets include OpenStreetMap and Overture footprint data and are distributed under ODbL 1.0. The optional GloBFP height values and canopy raster also carry separate CC BY 4.0 attribution. See the [machine-readable source records](../data-manifest/ancillary.json), [inventory manifest](../data-manifest/inventory.json), [weather manifest](../data-manifest/weather.json), [iteration 2 source ledger](../data-manifest/iteration2_sources.json), and [source review](../docs/iteration2-sources.md) for versions, source URLs, and checksums.
 
 ## Building inventory and mapped geometry
 
@@ -35,6 +35,24 @@ The local sensitivity layer masks model outlines and parts and canopy cells, fil
 PVGIS data are free with no restrictions on use under the [PVGIS usage conditions](https://joint-research-centre.ec.europa.eu/photovoltaic-geographical-information-system-pvgis/general-information/usage-conditions-data-protection_en). Credit the Photovoltaic Geographical Information System (PVGIS) of the European Commission Joint Research Centre. The satellite-derived SARAH3 source is a separate [EUMETSAT CM SAF record under CC BY 4.0](https://wui.cmsaf.eu/safira/action/viewDoiDetails?acronym=SARAH_V003); cite Pfeifroth et al. (2023), *Surface Radiation Data Set - Heliosat (SARAH) - Edition 3*, [DOI 10.5676/EUM_SAF_CM/SARAH/V003](https://doi.org/10.5676/EUM_SAF_CM/SARAH/V003). PVGIS 5.3 and the SARAH3 data were accessed 2026-11-30.
 
 NASA POWER is used only for the monthly weather-source sensitivity. The NASA-managed [Registry of Open Data on AWS entry for NASA POWER](https://registry.opendata.aws/nasa-power/) states that there are no restrictions on use, access, or download, requests citation of POWER, and lists the dataset under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). NASA POWER's [AWS documentation](https://power.larc.nasa.gov/docs/services/aws/) says its services, including APIs, use the common Analysis Ready Datastore and that APIs process and deliver data from that datastore. Its [monthly API documentation](https://power.larc.nasa.gov/docs/services/api/temporal/monthly/) identifies NASA CERES SYN1deg as a solar-data source. Taken together, these product-level terms and service documents support reuse of this POWER API output under CC BY 4.0; they do not independently license upstream files obtained outside POWER. Credit NASA Langley Research Center's Prediction of Worldwide Energy Resources (POWER) Project and identify the service, version, product, and access date: monthly API v2.10.1, CERES SYN1deg, accessed 2026-11-30. Follow the [NASA POWER referencing guide](https://power.larc.nasa.gov/docs/referencing/), and see the [data FAQ](https://power.larc.nasa.gov/docs/faqs/data/).
+
+## Iteration 2 height and imagery sources
+
+### Copernicus Urban Atlas Building Block Height 2021
+
+The height sensitivity uses a local subset of the Copernicus Land Monitoring Service Urban Atlas Building Block Height 2021 Bucharest item. Credit the European Union's Copernicus Land Monitoring Service information, identify the product and the [Copernicus Data Space Ecosystem](https://dataspace.copernicus.eu/) access point, and state that the local subset and analysis modify the source. The source policy allows commercial use under its full, open and free data policy and requires attribution, notice of modifications, and no implication of EU endorsement. The [product item](https://land.copernicus.eu/en/products/urban-atlas/building-height-2021) and [data policy](https://land.copernicus.eu/en/data-policy) provide the authoritative terms.
+
+Suggested notice:
+
+> Contains modified European Union's Copernicus Land Monitoring Service information, Urban Atlas Building Block Height 2021, Bucharest item; accessed 2026-11-30 through the Copernicus Data Space Ecosystem. © European Union. This work does not imply official endorsement by the European Union.
+
+### OpenAerialMap orthomosaic
+
+The `Raul Doamnei-LIDL` orthomosaic was contributed by Alex and published through the Open Imagery Network. OAM makes OIN imagery available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) and specifies attribution to Open Imagery Network contributors. Include the item name, contributor, acquisition dates, OAM/OIN credit, license link, and any changes when reusing imagery. Source item file: [GeoTIFF](https://oin-hotosm-temp.s3.us-east-1.amazonaws.com/6807c9a5cd738b2388b1156e/0/6807c9a5cd738b2388b1156f.tif); [OAM license terms](https://openaerialmap.org/legal/).
+
+Suggested notice:
+
+> Alex and Open Imagery Network contributors, *Raul Doamnei-LIDL*, acquired 2025-04-21/22, accessed 2026-11-30, CC BY 4.0. Image windows and audit annotations are project modifications.
 
 ## Separate license records
 

@@ -1,0 +1,32 @@
+window_id,roof_input_group,height_band,density_band,sector,candidate_roofs,candidate_projected_area_m2,attempted_roofs,all_four_scenarios_fit_roofs,rejected_reason_counts
+S1_968_559,mapped_lowrise_unmapped_shape,low_rise,lower,1,5,543.124293614333,3,3,{}
+S1_968_559,mapped_lowrise_unmapped_shape,low_rise,medium,1,13,1673.7051925565006,3,3,{}
+S1_968_559,unknown_use_small_lowrise,low_rise,lower,1,75,5907.4303738691515,5,3,"{""ambiguous_ridge_axis"": 2}"
+S1_968_559,unknown_use_small_lowrise,low_rise,medium,1,64,5751.949870919936,4,3,"{""roof_dimensions_incompatible"": 1}"
+S1_972_561,mapped_lowrise_unmapped_shape,low_rise,lower,1,1,160.38238127651965,1,1,{}
+S1_972_561,unknown_use_small_lowrise,low_rise,lower,1,36,2130.3791322294005,3,3,{}
+S2_985_553,unknown_use_small_lowrise,low_rise,medium,2,1070,65414.32216020969,4,3,"{""poor_simple_roof_fit"": 1}"
+S2_990_546,unknown_use_small_lowrise,low_rise,lower,2,77,5870.6668336194125,3,3,{}
+S2_990_546,unknown_use_small_lowrise,low_rise,medium,2,44,3829.594820290596,4,3,"{""roof_dimensions_incompatible"": 1}"
+S3_984_540,unknown_use_small_lowrise,low_rise,lower,3,9,957.4653258071128,6,3,"{""poor_simple_roof_fit"": 2, ""roof_dimensions_incompatible"": 1}"
+S3_984_540,unknown_use_small_lowrise,low_rise,medium,3,17,1508.4837251129147,6,3,"{""ambiguous_ridge_axis"": 1, ""poor_simple_roof_fit"": 2}"
+S3_994_542,mapped_lowrise_unmapped_shape,low_rise,medium,3,13,878.9447189192606,4,3,"{""poor_simple_roof_fit"": 1}"
+S3_994_542,mapped_lowrise_unmapped_shape,mid_rise,medium,3,2,1288.3689435387466,2,0,"{""roof_dimensions_incompatible"": 2}"
+S3_994_542,unknown_use_small_lowrise,low_rise,lower,3,9,541.1784143792804,5,3,"{""ambiguous_ridge_axis"": 1, ""roof_dimensions_incompatible"": 1}"
+S3_994_542,unknown_use_small_lowrise,low_rise,medium,3,145,11506.417587766718,3,3,{}
+S3_994_542,unknown_use_small_lowrise,low_rise,higher,3,1,78.68577374923579,1,1,{}
+S4_980_538,mapped_lowrise_unmapped_shape,low_rise,lower,4,2,396.3138523543081,2,1,"{""roof_dimensions_incompatible"": 1}"
+S4_980_538,unknown_use_small_lowrise,low_rise,lower,4,38,2407.6657183255497,3,3,{}
+S4_985_529,unknown_use_small_lowrise,low_rise,lower,4,84,3205.358592937868,4,3,"{""poor_simple_roof_fit"": 1}"
+S4_985_529,unknown_use_small_lowrise,low_rise,medium,4,2,72.63782977015387,2,2,{}
+S5_977_535,incomplete_mapped_gable,low_rise,medium,5,1,149.65430069109274,1,1,{}
+S5_977_535,mapped_lowrise_unmapped_shape,low_rise,medium,5,150,15157.544986611942,4,3,"{""ambiguous_ridge_axis"": 1}"
+S5_977_535,mapped_lowrise_unmapped_shape,mid_rise,medium,5,10,1604.452869638594,4,3,"{""poor_simple_roof_fit"": 1}"
+S5_977_535,unknown_use_small_lowrise,low_rise,lower,5,5,261.17315648572657,4,3,"{""ambiguous_ridge_axis"": 1}"
+S5_977_535,unknown_use_small_lowrise,low_rise,medium,5,175,13198.691329112331,3,3,{}
+S5_978_539,mapped_lowrise_unmapped_shape,low_rise,medium,5,9,1505.5244749724627,3,3,{}
+S5_978_539,mapped_lowrise_unmapped_shape,mid_rise,medium,5,6,1122.7673091387915,3,3,{}
+S5_978_539,unknown_use_small_lowrise,low_rise,medium,5,170,14738.884790609383,4,3,"{""roof_dimensions_incompatible"": 1}"
+S6_963_544,unknown_use_small_lowrise,low_rise,medium,6,11,643.794312998262,3,3,{}
+S6_969_549,unknown_use_small_lowrise,low_rise,lower,6,19,1571.0153881193917,3,3,{}
+S6_969_549,unknown_use_small_lowrise,low_rise,medium,6,1,87.60335995725796,1,1,{}

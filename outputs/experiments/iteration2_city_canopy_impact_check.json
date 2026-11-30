@@ -1,0 +1,10 @@
+{
+  "cohort": "Census of matched production building-only and seasonal-canopy estimates, using finite series, 99.5% sampled roof area, less than 50% above-start conflict in both scenes and full canopy support through the 500 m production cast range of the whole roof.",
+  "geometry": "Comparable horizontal roof samples using central building heights on the same weather.",
+  "loss": "Central bare minus central seasonal irradiation in kWh/m\u00b2 on the same projected roof.",
+  "rank_tie_rule": "Round irradiation to six decimals for ranking, sort higher first and break ties by building ID ascending. Use ceil(N/5) within each city or sector cohort and divide shared membership by that size.",
+  "canopy_imagery_year": 2019,
+  "model_has_height_eligibility_filter": false,
+  "canopy_stage_result_sha256": "18cfc07f796bb9536d3cc61ed54b03c38252a4e27adbbce7188e4c204e8557dd",
+  "result_sha256": "3e61e9a0ee445f7cb842cdb5ad6862ec1fa9ea95674061d418c2992344898c38"
+}

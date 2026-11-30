@@ -1,0 +1,34 @@
+{
+  "tile": "486_268",
+  "buildings": 4118,
+  "initial_city_threads": 4,
+  "clean_replay_threads": 2,
+  "clean_run": "iteration2_city_canopy.py all --tile-id 486_268 --threads 2 --output <fresh-directory>",
+  "restart_run": "Repeat the command with the same replay directory.",
+  "checks": [
+    {
+      "phase_cache": "canopy_ac331902c0e21278",
+      "primary_sha256": "08e055692f557aead12bc442d157bc5760f3571738a4c6ba6d5c58783b0e6d44",
+      "clean_replay_sha256": "08e055692f557aead12bc442d157bc5760f3571738a4c6ba6d5c58783b0e6d44",
+      "restart_reused_cache": true
+    },
+    {
+      "phase_cache": "reference-canopy_6f9789ed80ab7c97",
+      "primary_sha256": "1c98178235d3e656301da8587a98d6ef44ac91afbd387cf93651025473e24399",
+      "clean_replay_sha256": "1c98178235d3e656301da8587a98d6ef44ac91afbd387cf93651025473e24399",
+      "restart_reused_cache": true
+    },
+    {
+      "phase_cache": "reference_54db40c2811342de",
+      "primary_sha256": "efb97ae557faa2144809a72bc1590d66532dadaa7451784651f9c482daeeb29b",
+      "clean_replay_sha256": "efb97ae557faa2144809a72bc1590d66532dadaa7451784651f9c482daeeb29b",
+      "restart_reused_cache": true
+    },
+    {
+      "phase_cache": "stress_a5b507a5ea356cee",
+      "primary_sha256": "db4fd2deb1c25a1ad75549728a57dc090d159c168c24aeaf2c289cb4bb4ce1cd",
+      "clean_replay_sha256": "db4fd2deb1c25a1ad75549728a57dc090d159c168c24aeaf2c289cb4bb4ce1cd",
+      "restart_reused_cache": true
+    }
+  ]
+}

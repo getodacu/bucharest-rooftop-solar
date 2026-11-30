@@ -1,0 +1,156 @@
+{
+  "inventory": "b451702 November 2026 canonical roofs and obstruction inventory",
+  "seed": 20261130,
+  "generator": "numpy PCG64",
+  "window_width_m": 600,
+  "minimum_roofs_in_owner_sector": 30,
+  "shadow_halo_m": 850,
+  "minimum_required_effective_core_gap_m": 1710,
+  "legacy_and_development_areas": {
+    "lipscani": [
+      587084.4928404418,
+      325857.08285451215,
+      588343.2457963293,
+      327119.0019514011
+    ],
+    "drumul_taberei": [
+      580952.3659868998,
+      324866.4917808833,
+      582211.5690715299,
+      326134.1332323282
+    ],
+    "cotroceni": [
+      584555.1997775843,
+      325541.12903211126,
+      585811.1099435363,
+      326781.00343840814
+    ],
+    "primaverii": [
+      586370.7758262457,
+      329885.5904364106,
+      587575.6389314622,
+      331105.78967252607
+    ],
+    "vatra_luminoasa": [
+      590929.2906424804,
+      326731.19846267934,
+      592165.0932046032,
+      328001.9180066191
+    ],
+    "tei": [
+      589026.2323137462,
+      328725.14719307644,
+      590341.0484771068,
+      329996.99977907696
+    ],
+    "bucurestii_noi": [
+      582512.4320649072,
+      331938.1722073839,
+      583734.0817917932,
+      333161.8306303451
+    ],
+    "486_268": [
+      583181.8738886793,
+      321589.66461763694,
+      584449.7440175258,
+      322860.02735883545
+    ],
+    "489_273": [
+      586779.0426542312,
+      327580.3804041398,
+      588025.929484036,
+      328825.8466334719
+    ]
+  },
+  "eligible_frame": "Non-overlapping 600 m EPSG:3844 grid cores with half-open edges. A building belongs by footprint representative point and canonical sector. Only the sector with the largest roof count in each core is eligible (ties go to lower sector). Only windows with positive probability have population support. The numerical bounds also encompass all selected roof footprints.",
+  "stratification": "Within sector average the fractional ranks of five window covariates, sort by score then window ID and split at the median. Draw uniformly from all lower-by-upper pairs with clear effective core separation.",
+  "covariates": [
+    "small_low_rise_fraction",
+    "density_median",
+    "imputed_fraction",
+    "canopy_fraction",
+    "municipal_edge_fraction"
+  ],
+  "weights": "Inverse marginal probability of the selected window across its sector's admissible pairs.",
+  "geographic_inference": "Groups with zero inclusion probability, including legacy and development halos, sparse cores and minority-sector roofs, have no design-based estimate. Across sectors the shadow halos may touch. Intersecting halo groups form spatial clusters.",
+  "population_roofs": 174295,
+  "population_projected_area_m2": 43193567.61878431,
+  "positive_probability_roofs": 51193,
+  "positive_probability_projected_area_m2": 14027420.2641133,
+  "sample_roofs": 3259,
+  "sample_projected_area_m2": 686331.7333322371,
+  "spatial_clusters": 10,
+  "sector_pair_draws": [
+    {
+      "sector": 1,
+      "admissible_pair_count": 410,
+      "draw_zero_based": 328,
+      "window_ids": [
+        "S1_972_561",
+        "S1_968_559"
+      ],
+      "effective_core_gap_m": 1878.618775318885
+    },
+    {
+      "sector": 2,
+      "admissible_pair_count": 19,
+      "draw_zero_based": 12,
+      "window_ids": [
+        "S2_990_546",
+        "S2_985_553"
+      ],
+      "effective_core_gap_m": 4314.79081182229
+    },
+    {
+      "sector": 3,
+      "admissible_pair_count": 634,
+      "draw_zero_based": 278,
+      "window_ids": [
+        "S3_984_540",
+        "S3_994_542"
+      ],
+      "effective_core_gap_m": 5335.141836281154
+    },
+    {
+      "sector": 4,
+      "admissible_pair_count": 706,
+      "draw_zero_based": 227,
+      "window_ids": [
+        "S4_985_529",
+        "S4_980_538"
+      ],
+      "effective_core_gap_m": 5359.929645035514
+    },
+    {
+      "sector": 5,
+      "admissible_pair_count": 21,
+      "draw_zero_based": 19,
+      "window_ids": [
+        "S5_977_535",
+        "S5_978_539"
+      ],
+      "effective_core_gap_m": 1769.9978813286286
+    },
+    {
+      "sector": 6,
+      "admissible_pair_count": 110,
+      "draw_zero_based": 52,
+      "window_ids": [
+        "S6_963_544",
+        "S6_969_549"
+      ],
+      "effective_core_gap_m": 3808.0046033992326
+    }
+  ],
+  "inputs_sha256": {
+    "outputs/solar_buildings.parquet": "935f4b4ca9db68388f8498cabfc20271064ee27e409f3a30fa20a04e3bb23d40",
+    "outputs/solar_canopy_proximity.parquet": "0ee84181f26ea1e9c9022a675df447b6facca9ef53a0dc33101515343752af44",
+    "data/processed/canopy/canopy_height_3m.tif": "2110d921adcd83277dc8afce324e691dadffda6d05d999967bad31c130de7b42",
+    "config/solar_experiments.json": "2c8d84ce02b46a8fe27265f28aef9d8e3452ddaafe164da5b6a86963a9073e0a",
+    "outputs/inventory/admin.parquet": "995581edada396665864ba2d18911c96d60d7b9b47fb02705aeb831269c90a1f"
+  },
+  "holdout_sha256": {
+    "holdout_windows.parquet": "3d6f3e7c245307bc0ffa6e9c14ce4a4a1a9fad3c9901caa0d2132b86f3378bbe",
+    "holdout_buildings.parquet": "612a0e4ea8bab9721a8cbf45f31c007bad9f232e20fce524e25f484c7b6f99fc"
+  }
+}
