@@ -1,0 +1,16 @@
+{
+  "product": "Copernicus Land Monitoring Service, Urban Atlas Building Block Height 2021",
+  "item_id": "CLMS_UA_BBH_S2021_R10m_RO001L1_BUCURESTI_03035_V02_R03_20260226",
+  "item_url": "https://stac.dataspace.copernicus.eu/v1/collections/clms_ua_building-height_europe_10m_3yearly_v1/items/CLMS_UA_BBH_S2021_R10m_RO001L1_BUCURESTI_03035_V02_R03_20260226",
+  "documentation_url": "https://land.copernicus.eu/en/technical-library/product-user-manual-building-block-height-2021/@@download/file",
+  "doi_url": "https://doi.org/10.2909/c5215520-98e9-4035-be56-d28156cd4dcd",
+  "metadata_checked_on": "2026-11-30",
+  "proj:code": "EPSG:3035",
+  "proj:shape": [2169, 2116],
+  "proj:transform": [10.0, 0.0, 5583000.0, 0.0, -10.0, 2518820.0],
+  "asset_size_bytes": 1693340,
+  "asset_checksum_multihash": "d5011060139fa74ae93b7b6168064aac84537a",
+  "product_download_url": "https://download.dataspace.copernicus.eu/odata/v1/Products(e4566645-7f85-4942-aba1-992e4fe6f723)/$value",
+  "anonymous_download_http_status": 401,
+  "use_in_screen": "Grid metadata used for footprint comparisons. Generated using European Union's Copernicus Land Monitoring Service information, with funding by the European Union."
+}

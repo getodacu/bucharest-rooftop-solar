@@ -8,6 +8,8 @@ Every one of the **174,295 mapped buildings** has annual, seasonal and monthly v
 
 Winter shading had the greatest relative effect in Lipscani. The median winter loss was **11.3%**, compared with **3.1%** in Drumul Taberei and **8.8%** in Primăverii. Assumed heights, canopy and roof geometry could each alter rankings materially. On the separate Tei holdout, a finer angular and distance calculation changed the annual estimate by less than 4.15 kWh/m² for 90% of the roofs. [Full research report](docs/research-report.md) · [Pilot and holdout evidence](outputs/experiments/)
 
+The second iteration proposes testing better building heights and seasonal tree shadows across all six sectors. It includes a citywide check of which footprints enclose a pixel in the Copernicus building-height grid. [Citywide research plan and sector results](docs/citywide-iteration-2.md)
+
 | Local product | Contents |
 |---|---|
 | [Citywide building estimates](outputs/solar_buildings.parquet) | One GeoParquet row per mapped building, including geometry, sector, selected model, height provenance, irradiation per m², incident kWh, competing estimates and quality flags. |
